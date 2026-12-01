@@ -1,111 +1,104 @@
-/* Boras — contenu de la carte et interactions.
-   Pour modifier la carte : éditer MENU ci-dessous (price: null => « Prix en salle »). */
+/* Boras : contenu de la carte et petits comportements de la page.
+   Pour changer la carte, modifier MENU. price: null => pas de prix affiché. */
 const MENU = [
   {
-    id: "entrees", label: "Entrées", icon: "i-caprese",
-    intro: "Pour commencer en douceur.",
+    id: "entrees", label: "Entrées", intro: "Pour commencer.",
     items: [
-      { name: "Tomates mozzarella", desc: "Tomates, mozzarella, filet d'huile d'olive", icon: "i-caprese", price: null },
-      { name: "Salade verte", desc: "Petite salade de saison, vinaigrette maison", icon: "i-salad", price: null },
+      { name: "Tomates mozzarella", desc: "Tomates, mozzarella, huile d'olive", art: "d-caprese", price: null },
+      { name: "Petite salade verte", desc: "Vinaigrette maison", art: "d-salad", price: null },
     ],
   },
   {
-    id: "salades", label: "Salades", icon: "i-salad",
-    intro: "Généreuses et fraîches, servies en plat.",
+    id: "salades", label: "Salades", intro: "Servies en plat, avec du pain.",
     items: [
-      { name: "Salade César", desc: "Salade, poulet, croûtons, parmesan, sauce César", icon: "i-salad", price: 13.5 },
-      { name: "Salade chèvre chaud", desc: "Salade, fromage au lait de chèvre chaud, pain", icon: "i-salad", price: 13.5 },
-      { name: "Salade composée au thon", desc: "Thon, haricots verts, tomates, carottes", icon: "i-salad", price: 13.5 },
-      { name: "Salade pomme de terre froide", desc: "Pommes de terre, salade, crudités", icon: "i-salad", price: 13.5 },
-      { name: "Salade Boras", desc: "Salade mixte, noix, raisins secs, fromage blanc", icon: "i-salad", price: 14, badge: "La signature" },
+      { name: "Salade César", desc: "Salade, poulet, croûtons, parmesan", art: "d-salad", price: 13.5 },
+      { name: "Salade chèvre chaud", desc: "Salade, fromage au lait de chèvre chaud, pain", art: "d-salad", price: 13.5 },
+      { name: "Salade composée au thon", desc: "Thon, haricots verts, tomates, carottes", art: "d-salad", price: 13.5 },
+      { name: "Salade pomme de terre froide", desc: "Pommes de terre, salade, crudités", art: "d-salad", price: 13.5 },
+      { name: "Salade Boras", desc: "Salade mixte, noix, raisins secs, fromage blanc", art: "d-salad", price: 14 },
     ],
   },
   {
-    id: "plats", label: "Grillades & plats", icon: "i-steak",
-    intro: "Servis avec frites maison, riz ou légumes.",
+    id: "plats", label: "Plats", intro: "Avec frites maison, riz ou légumes.",
     items: [
-      { name: "Pièce de bœuf", desc: "Frites maison, haricots verts, sauce au choix", icon: "i-steak", price: null, badge: "Incontournable" },
-      { name: "Entrecôte grillée", desc: "Riz, crudités, sauce poivre", icon: "i-steak", price: null },
-      { name: "Poulet sauté aux poivrons", desc: "Émincé de poulet, poivrons, oignons, frites maison et crudités", icon: "i-chicken", price: null },
-      { name: "Escalope de poulet à la crème", desc: "Sauce crème, frites maison, salade", icon: "i-chicken", price: null },
-      { name: "Omelette aux champignons", desc: "Option végétarienne, salade et frites maison", icon: "i-omelette", price: null, badge: "Végétarien" },
+      { name: "Pièce de bœuf", desc: "Frites maison, haricots verts", art: "d-steak", price: null },
+      { name: "Entrecôte", desc: "Riz, crudités, sauce poivre", art: "d-steak", price: null },
+      { name: "Poulet sauté aux poivrons", desc: "Frites maison, crudités", art: "d-chicken", price: null },
+      { name: "Escalope de poulet à la crème", desc: "Frites maison, salade", art: "d-chicken", price: null },
+      { name: "Omelette aux champignons", desc: "Sans viande. Salade et frites maison", art: "d-omelette", price: null },
     ],
   },
   {
-    id: "burgers", label: "Burgers", icon: "i-burger",
-    intro: "Pain brioché, steak généreux, frites maison.",
+    id: "burgers", label: "Burgers", intro: "Servis avec des frites maison.",
     items: [
-      { name: "Burger maison", desc: "Steak haché, cheddar, salade, tomate, oignons, sauce maison", icon: "i-burger", price: null },
-      { name: "Portion de frites maison", desc: "Coupées et cuites sur place", icon: "i-fries", price: null },
+      { name: "Burger maison", desc: "Steak haché, cheddar, salade, tomate, oignons", art: "d-burger", price: null },
+      { name: "Frites maison", desc: "La portion", art: "d-fries", price: null },
     ],
   },
   {
-    id: "desserts", label: "Desserts & goûter", icon: "i-creme",
-    intro: "Faits maison, à toute heure de l'après-midi.",
+    id: "desserts", label: "Desserts", intro: "Faits ici.",
     items: [
-      { name: "Crème brûlée", desc: "Vanille, caramel craquant", icon: "i-creme", price: null },
-      { name: "Chocolat chaud", desc: "Le favori de nos habitués", icon: "i-choco", price: null, badge: "Coup de cœur" },
-      { name: "Dessert du jour", desc: "Demandez la suggestion en salle", icon: "i-creme", price: null },
+      { name: "Crème brûlée", desc: "", art: "d-creme", price: null },
+      { name: "Chocolat chaud", desc: "", art: "d-choco", price: null },
+      { name: "Dessert du jour", desc: "Demandez en salle", art: "d-creme", price: null },
     ],
   },
   {
-    id: "boissons", label: "Café & boissons", icon: "i-coffee",
-    intro: "Dès 8h30, le café du matin.",
+    id: "boissons", label: "Boissons", intro: "Café servi dès 8h30.",
     items: [
-      { name: "Café, thé, infusions", desc: "Expresso, allongé, crème…", icon: "i-coffee", price: null },
-      { name: "Boissons fraîches", desc: "Sodas, jus, eaux", icon: "i-coffee", price: null },
+      { name: "Café, thé, infusions", desc: "", art: "d-coffee", price: null },
+      { name: "Sodas, jus, eaux", desc: "", art: "d-coffee", price: null },
     ],
   },
 ];
 
-const SIGNATURES = [
-  { name: "Pièce de bœuf & frites maison", desc: "Une belle quantité de viande, bien assaisonnée, avec des frites coupées sur place.", icon: "i-steak", tag: "Incontournable" },
-  { name: "Burger maison", desc: "Généreux, servi avec ses frites maison dorées et croustillantes.", icon: "i-burger" },
-  { name: "Salade Boras", desc: "Notre signature : salade mixte, noix, raisins secs et fromage blanc.", icon: "i-salad", tag: "Signature" },
-  { name: "Poulet sauté aux poivrons", desc: "Émincé de poulet poêlé, poivrons fondants, frites et crudités.", icon: "i-chicken" },
-  { name: "Omelette aux champignons", desc: "L'option végétarienne que nos clients recommandent.", icon: "i-omelette" },
-  { name: "Crème brûlée & chocolat chaud", desc: "Pour finir en douceur, ou pour l'heure du goûter.", icon: "i-creme" },
+const SKETCHES = [
+  ["d-steak", "Pièce de bœuf"],
+  ["d-fries", "Frites maison"],
+  ["d-burger", "Burger"],
+  ["d-chicken", "Poulet aux poivrons"],
+  ["d-creme", "Crème brûlée"],
+  ["d-choco", "Chocolat chaud"],
 ];
 
-const fmt = (p) => p.toFixed(2).replace(".", ",") + " €";
-const icon = (id) => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
+const euro = (p) => p.toFixed(2).replace(".", ",") + " €";
+const draw = (id) => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
 
-/* --- Incontournables --- */
-const dishes = document.getElementById("signature-dishes");
-dishes.innerHTML = SIGNATURES.map((d) => `
-  <article class="dish reveal">
-    ${d.tag ? `<span class="tag">${d.tag}</span>` : ""}
-    <div class="dish-art">${icon(d.icon)}</div>
-    <h3>${d.name}</h3>
-    <p>${d.desc}</p>
-  </article>`).join("");
+/* Carte papier de la page d'accueil : les vraies salades */
+const salads = MENU.find((c) => c.id === "salades").items;
+document.getElementById("paper-salads").innerHTML = salads
+  .map((s) => `<li><span>${s.name}${s.name === "Salade Boras" ? `<small>${s.desc}</small>` : ""}</span><span>${euro(s.price)}</span></li>`)
+  .join("");
 
-/* --- La carte --- */
+document.getElementById("sketches").innerHTML = SKETCHES
+  .map(([id, label]) => `<li>${draw(id)}${label}</li>`).join("");
+
+/* Fenêtre « La carte » */
 const tabs = document.getElementById("menu-tabs");
 const body = document.getElementById("menu-body");
-const START = Math.max(0, MENU.findIndex((c) => c.id === "salades"));
-tabs.innerHTML = MENU.map((c, i) => `
-  <button class="menu-tab" role="tab" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${i === START}" tabindex="${i === START ? 0 : -1}">${c.label}</button>`).join("");
+const START = MENU.findIndex((c) => c.id === "salades");
+tabs.innerHTML = MENU.map((c, i) =>
+  `<button class="carte-tab" role="tab" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${i === START}" tabindex="${i === START ? 0 : -1}">${c.label}</button>`).join("");
 body.innerHTML = MENU.map((c, i) => `
-  <section class="menu-panel" role="tabpanel" id="panel-${c.id}" aria-labelledby="tab-${c.id}" ${i === START ? "" : "hidden"}>
-    <div class="menu-panel-head">${icon(c.icon)}<div><h3>${c.label}</h3><p>${c.intro}</p></div></div>
-    <ul class="menu-list">
+  <section class="carte-panel" role="tabpanel" id="panel-${c.id}" aria-labelledby="tab-${c.id}" ${i === START ? "" : "hidden"}>
+    <h3>${c.label}</h3>
+    <p>${c.intro}</p>
+    <ul class="carte-list">
       ${c.items.map((it) => `
-        <li class="menu-item">
-          ${icon(it.icon)}
+        <li class="carte-item">
+          ${draw(it.art)}
           <div>
-            <p class="menu-item-name">${it.name}</p>
-            <p class="menu-item-desc">${it.desc}</p>
-            ${it.badge ? `<span class="menu-item-badge">${it.badge}</span>` : ""}
+            <p class="carte-item-name">${it.name}</p>
+            ${it.desc ? `<p class="carte-item-desc">${it.desc}</p>` : ""}
           </div>
-          <p class="menu-price${it.price == null ? " soft" : ""}">${it.price == null ? "Prix en salle" : fmt(it.price)}</p>
+          <p class="carte-price${it.price == null ? " none" : ""}">${it.price == null ? "en salle" : euro(it.price)}</p>
         </li>`).join("")}
     </ul>
-    ${c.id === "plats" ? `<div class="menu-formule"><p class="eyebrow">Formule du midi</p><strong>Entrée + Plat + Dessert · 19 €</strong></div>` : ""}
+    ${c.id === "plats" ? `<p class="carte-formule">Le midi : entrée, plat et dessert pour 19 €</p>` : ""}
   </section>`).join("");
 
-const tabButtons = [...tabs.querySelectorAll(".menu-tab")];
-function selectTab(btn, focus = true) {
+const tabButtons = [...tabs.querySelectorAll(".carte-tab")];
+function selectTab(btn) {
   tabButtons.forEach((b) => {
     const on = b === btn;
     b.setAttribute("aria-selected", on);
@@ -113,73 +106,49 @@ function selectTab(btn, focus = true) {
     document.getElementById(b.getAttribute("aria-controls")).hidden = !on;
   });
   body.scrollTop = 0;
-  if (focus) btn.focus();
+  btn.focus();
   btn.scrollIntoView({ block: "nearest", inline: "nearest" });
 }
-tabs.addEventListener("click", (e) => { const b = e.target.closest(".menu-tab"); if (b) selectTab(b); });
+tabs.addEventListener("click", (e) => { const b = e.target.closest(".carte-tab"); if (b) selectTab(b); });
 tabs.addEventListener("keydown", (e) => {
   const i = tabButtons.indexOf(document.activeElement);
   if (i < 0) return;
-  const map = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
-  if (e.key in map) { e.preventDefault(); selectTab(tabButtons[(map[e.key] + tabButtons.length) % tabButtons.length]); }
+  const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 }[e.key];
+  if (to !== undefined) { e.preventDefault(); selectTab(tabButtons[(to + tabButtons.length) % tabButtons.length]); }
 });
 
 const dialog = document.getElementById("carte");
-let lastTrigger = null;
-function openMenu(trigger) {
-  lastTrigger = trigger || null;
+let opener = null;
+function openMenu(btn) {
+  opener = btn || null;
   if (!dialog.open) dialog.showModal();
   document.body.style.overflow = "hidden";
   if (location.hash !== "#carte") history.pushState(null, "", "#carte");
 }
-function closeMenu() { if (dialog.open) dialog.close(); }
 dialog.addEventListener("close", () => {
   document.body.style.overflow = "";
   if (location.hash === "#carte") history.replaceState(null, "", location.pathname + location.search);
-  lastTrigger?.focus();
+  opener?.focus();
 });
-dialog.addEventListener("click", (e) => { if (e.target === dialog) closeMenu(); });
+dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
 document.querySelectorAll("[data-open-menu]").forEach((b) => b.addEventListener("click", () => openMenu(b)));
-document.querySelectorAll("[data-close-menu]").forEach((b) => b.addEventListener("click", closeMenu));
-window.addEventListener("popstate", () => { if (location.hash !== "#carte") closeMenu(); });
+document.querySelectorAll("[data-close-menu]").forEach((b) => b.addEventListener("click", () => dialog.close()));
+addEventListener("popstate", () => { if (location.hash !== "#carte" && dialog.open) dialog.close(); });
 if (location.hash === "#carte") openMenu();
 
-/* --- Horaires : jour courant + ouvert/fermé (heure de Paris) --- */
+/* Aujourd'hui : ouvert ou fermé, à l'heure de Paris */
 const HOURS = { 0: [510, 1020], 1: [510, 1230], 2: [510, 1230], 3: [510, 1230], 4: [510, 1230], 5: [510, 1230], 6: [510, 1230] };
+const DAYS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
 const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
-const get = (t) => parts.find((p) => p.type === t)?.value;
-const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday"));
-const mins = +get("hour") * 60 + +get("minute");
+const part = (t) => parts.find((p) => p.type === t)?.value;
+const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(part("weekday"));
+const now = +part("hour") * 60 + +part("minute");
+const hm = (m) => `${Math.floor(m / 60)}h${m % 60 ? String(m % 60).padStart(2, "0") : ""}`;
+const [open, close] = HOURS[day];
+
 document.querySelector(`#hours tr[data-day="${day}"]`)?.classList.add("today");
-const [o, c] = HOURS[day];
-const badge = document.getElementById("open-badge");
-const text = document.getElementById("open-text");
-const hm = (m) => `${Math.floor(m / 60)}h${String(m % 60).padStart(2, "0")}`;
-if (mins >= o && mins < c) text.textContent = `Ouvert maintenant · jusqu'à ${hm(c)}`;
-else { badge.classList.add("closed"); text.textContent = mins < o ? `Fermé · ouvre à ${hm(o)}` : "Fermé · ouvre demain à 8h30"; }
-
-/* --- Header + nav active + reveal --- */
-const header = document.querySelector(".site-header");
-const onScroll = () => header.classList.toggle("scrolled", scrollY > 8);
-addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-const navLinks = [...document.querySelectorAll(".nav a")];
-const spy = new IntersectionObserver((entries) => {
-  entries.forEach((en) => {
-    if (en.isIntersecting) navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id));
-  });
-}, { rootMargin: "-45% 0px -50% 0px" });
-navLinks.forEach((a) => { const s = document.querySelector(a.getAttribute("href")); if (s) spy.observe(s); });
-
-document.querySelectorAll(".section-head, .value, .info-card, .gouter-grid > *").forEach((el) => el.classList.add("reveal"));
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const io = new IntersectionObserver((entries) => {
-  entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach((el, i) => {
-  if (reduce) return el.classList.add("in");
-  el.style.transitionDelay = `${(i % 3) * 70}ms`;
-  io.observe(el);
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("today-label").textContent = `Aujourd'hui, ${DAYS[day]}`;
+const status = document.getElementById("open-text");
+if (now < open) status.textContent = `On ouvre à ${hm(open)}`;
+else if (now < close) status.textContent = `Ouvert jusqu'à ${hm(close)}`;
+else status.textContent = `Fermé pour aujourd'hui. Demain dès ${hm(HOURS[(day + 1) % 7][0])}`;
