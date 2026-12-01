@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boras — Brasserie maison à Brie-Comte-Robert</title>
+  <meta name="description" content="Boras, brasserie familiale à Brie-Comte-Robert : cuisine faite maison, frites maison, grillades, burgers et salades. Formule du midi, goûter et chocolat chaud. Ouvert 7j/7 dès 8h30.">
+  <meta name="theme-color" content="#14110f">
+  <meta property="og:title" content="Boras — Brasserie maison">
+  <meta property="og:description" content="Cuisine faite maison, frites maison et accueil familial à Brie-Comte-Robert.">
+  <meta property="og:type" content="restaurant">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Boras",
+    "servesCuisine": ["Brasserie", "Cuisine maison"],
+    "telephone": "+33954628631",
+    "priceRange": "€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Rue Gustave Eiffel",
+      "postalCode": "77170",
+      "addressLocality": "Brie-Comte-Robert",
+      "addressCountry": "FR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 48.7041738, "longitude": 2.6008143 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:30", "closes": "20:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:30", "closes": "17:00" }
+    ],
+    "hasMenu": "#carte"
+  }
+  </script>
+</head>
+<body>
+  <!-- Bibliothèque d'illustrations (trait doré) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-salad" viewBox="0 0 64 64"><path d="M6 32h52c0 13-11.6 22-26 22S6 45 6 32Z"/><path d="M18 54h28"/><path d="M14 32c0-6 5-10 10-9 1-6 8-9 13-6 4-4 12-2 13 4 4 1 6 6 4 11"/><circle cx="24" cy="27" r="3"/><circle cx="41" cy="26" r="2.5"/><path d="M30 22c2 3 2 7 0 10M45 30l-4 2"/></symbol>
+      <symbol id="i-steak" viewBox="0 0 64 64"><ellipse cx="32" cy="38" rx="27" ry="15"/><path d="M14 36c0-9 7-15 17-15 6 0 9 3 14 3 6 0 9 4 9 9 0 6-6 10-14 10-4 0-6-2-10-2-9 0-16-1-16-5Z"/><path d="M22 31l14 8M28 27l14 8M34 25l12 7"/></symbol>
+      <symbol id="i-burger" viewBox="0 0 64 64"><path d="M10 28c0-10 10-17 22-17s22 7 22 17Z"/><path d="M8 34h48"/><path d="M10 34c3 3 6-1 9 2s6-1 9 2 6-1 9 2 6-1 9 2 6-3 8-6"/><rect x="9" y="41" width="46" height="6" rx="3"/><path d="M11 47v1c0 3 3 5 6 5h30c3 0 6-2 6-5v-1"/><path d="M22 18h.01M32 16h.01M42 19h.01"/></symbol>
+      <symbol id="i-fries" viewBox="0 0 64 64"><path d="M16 28h32l-5 28H21Z"/><path d="M20 28l-3-16 5-1 3 17M27 28l-1-20h5l1 20M35 28l2-18 5 1-2 17M42 28l4-13 4 2-4 11"/><path d="M24 40c4 3 12 3 16 0"/></symbol>
+      <symbol id="i-chicken" viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="27" ry="12"/><path d="M14 40c2-5 6-6 9-4M24 34c3-4 8-4 10 0M36 35c3-3 8-3 10 1M44 40c3-2 6-1 7 2"/><path d="M20 44h6M30 46h8M42 45h5"/><path d="M28 22c0-5 4-9 9-9s8 4 8 8-3 7-7 7h-6"/><path d="M28 22l-6 6"/><circle cx="20" cy="30" r="2.5"/></symbol>
+      <symbol id="i-omelette" viewBox="0 0 64 64"><ellipse cx="32" cy="40" rx="27" ry="13"/><path d="M12 39c4-9 14-13 22-12 9 1 16 6 18 12-6 5-14 7-21 7s-15-2-19-7Z"/><path d="M24 35c0-3 4-3 4 0M34 32c0-3 4-3 4 0M40 38c0-3 4-3 4 0M28 40h.01M36 41h.01"/></symbol>
+      <symbol id="i-caprese" viewBox="0 0 64 64"><ellipse cx="32" cy="40" rx="27" ry="13"/><circle cx="20" cy="38" r="6"/><circle cx="32" cy="36" r="6"/><circle cx="44" cy="38" r="6"/><path d="M20 35v.01M32 33v.01M44 35v.01"/><path d="M26 44c2-3 5-3 7 0M38 44c2-3 5-3 7 0"/></symbol>
+      <symbol id="i-creme" viewBox="0 0 64 64"><path d="M8 34h48l-4 12c-1 4-5 6-9 6H21c-4 0-8-2-9-6Z"/><ellipse cx="32" cy="34" rx="24" ry="6"/><path d="M18 33l6-2 5 2 6-2 5 2 6-2"/><path d="M44 18c-3 2-3 6 0 8M48 20c3 2 2 5 0 6"/><path d="M40 12l3 4M48 12l-2 4"/></symbol>
+      <symbol id="i-choco" viewBox="0 0 64 64"><path d="M14 24h32v16c0 8-7 14-16 14s-16-6-16-14Z"/><path d="M46 28h4c4 0 6 3 6 6s-2 6-6 6h-5"/><path d="M10 56h40"/><path d="M24 8c-3 3 3 6 0 10M32 6c-3 3 3 7 0 12M40 8c-3 3 3 6 0 10"/><path d="M18 30c4 2 20 2 24 0"/></symbol>
+      <symbol id="i-coffee" viewBox="0 0 64 64"><path d="M16 26h28v12c0 8-6 14-14 14s-14-6-14-14Z"/><path d="M44 30h3c3 0 5 2 5 5s-2 5-5 5h-4"/><path d="M8 56c8 3 40 3 48 0"/><path d="M26 12c-2 2 2 5 0 8M34 12c-2 2 2 5 0 8"/></symbol>
+      <symbol id="i-flourish" viewBox="0 0 240 24"><path d="M2 12h88M150 12h88"/><path d="M90 12c8-10 18-10 22-2-4 6-12 6-14 0M150 12c-8-10-18-10-22-2 4 6 12 6 14 0"/><path d="M112 12l8-6 8 6-8 6Z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2Z"/><path d="M22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8Z"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M3 13l2-6h14l2 6v4H3Z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+      <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="10" cy="4" r="2"/><path d="M10 7v6h6l3 6"/><path d="M8 11a6 6 0 1 0 7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Boras, retour en haut">
+        <span class="brand-name">Boras</span>
+        <span class="brand-sub">Brasserie maison</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#maison">La maison</a>
+        <a href="#incontournables">Nos plats</a>
+        <a href="#formule">Formule midi</a>
+        <a href="#infos">Horaires &amp; accès</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-ghost hide-sm" href="tel:+33954628631"><svg class="ico"><use href="#i-phone"/></svg>09 54 62 86 31</a>
+        <button class="btn btn-gold" type="button" data-open-menu><svg class="ico"><use href="#i-book"/></svg>La carte</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Brie-Comte-Robert · depuis le matin jusqu'au soir</p>
+          <h1 id="hero-title">Une cuisine simple,<br><em>faite maison</em>,<br>servie avec le sourire.</h1>
+          <p class="lead">Frites maison, belles pièces de bœuf, burgers généreux et salades fraîches. Chez Boras, on vient pour bien manger et on revient pour l'accueil.</p>
+          <div class="hero-actions">
+            <button class="btn btn-gold btn-lg" type="button" data-open-menu><svg class="ico"><use href="#i-book"/></svg>Découvrir la carte</button>
+            <a class="btn btn-outline btn-lg" href="#infos"><svg class="ico"><use href="#i-pin"/></svg>Nous trouver</a>
+          </div>
+          <a class="rating" href="https://www.google.com/maps/place/?q=place_id:0x47e60986a277ae71:0x68c1c8b36e998b9d" target="_blank" rel="noopener" id="rating-link">
+            <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <span><strong>4,9/5</strong> sur Google · 25 avis</span>
+          </a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="plate-ring">
+            <div class="frame-corner tl"></div><div class="frame-corner tr"></div><div class="frame-corner bl"></div><div class="frame-corner br"></div>
+            <svg class="art art-main"><use href="#i-steak"/></svg>
+            <svg class="art art-a"><use href="#i-fries"/></svg>
+            <svg class="art art-b"><use href="#i-salad"/></svg>
+            <svg class="art art-c"><use href="#i-burger"/></svg>
+            <svg class="art art-d"><use href="#i-choco"/></svg>
+          </div>
+          <p class="open-badge" id="open-badge"><span class="dot"></span><span id="open-text">Ouvert 7j/7 dès 8h30</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULE -->
+    <section class="formule" id="formule" aria-labelledby="formule-title">
+      <div class="container formule-inner">
+        <svg class="flourish" aria-hidden="true"><use href="#i-flourish"/></svg>
+        <p class="eyebrow">Le midi</p>
+        <h2 id="formule-title">Entrée + Plat + Dessert</h2>
+        <p class="formule-price"><span>19</span>€</p>
+        <p class="formule-note">Cuisine maison, portions généreuses, et l'un des meilleurs rapports qualité-prix du coin.</p>
+        <svg class="flourish" aria-hidden="true"><use href="#i-flourish"/></svg>
+      </div>
+    </section>
+
+    <!-- LA MAISON -->
+    <section class="section" id="maison" aria-labelledby="maison-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">La maison</p>
+          <h2 id="maison-title">Un petit restaurant où l'on se sent bien</h2>
+          <p class="section-lead">Une salle décorée avec goût, des chaises confortables, une petite terrasse au calme et des gérants aux petits soins. Chez Boras, tout tourne autour de l'accueil familial et de la cuisine du jour.</p>
+        </header>
+        <ul class="values">
+          <li class="value"><svg class="v-ico"><use href="#i-fries"/></svg><h3>Frites maison</h3><p>Coupées et cuites sur place, croustillantes, comme il se doit.</p></li>
+          <li class="value"><svg class="v-ico"><use href="#i-hand"/></svg><h3>Accueil familial</h3><p>Le sourire en salle comme en cuisine, de l'arrivée jusqu'au café.</p></li>
+          <li class="value"><svg class="v-ico"><use href="#i-sun"/></svg><h3>Terrasse au calme</h3><p>Pour déjeuner dehors aux beaux jours, en toute tranquillité.</p></li>
+          <li class="value"><svg class="v-ico"><use href="#i-car"/></svg><h3>Parking gratuit</h3><p>Facile de se garer, juste devant. Accès en fauteuil roulant.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INCONTOURNABLES -->
+    <section class="section section-dark" id="incontournables" aria-labelledby="plats-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Nos incontournables</p>
+          <h2 id="plats-title">Ce que nos clients reviennent chercher</h2>
+        </header>
+        <div class="dishes" id="signature-dishes"><!-- rempli par main.js --></div>
+        <div class="center">
+          <button class="btn btn-gold btn-lg" type="button" data-open-menu><svg class="ico"><use href="#i-book"/></svg>Voir toute la carte</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOUTER -->
+    <section class="section gouter" aria-labelledby="gouter-title">
+      <div class="container gouter-grid">
+        <div class="gouter-art" aria-hidden="true">
+          <svg><use href="#i-choco"/></svg>
+          <svg><use href="#i-creme"/></svg>
+        </div>
+        <div>
+          <p class="eyebrow">L'après-midi</p>
+          <h2 id="gouter-title">L'heure du goûter</h2>
+          <p class="section-lead">Notre chocolat chaud a ses fidèles, et nos desserts maison aussi. Une pause douce, à savourer sans se presser, avec une crème brûlée ou une douceur du jour.</p>
+          <p class="section-lead">Et dès <strong>8h30</strong>, on vous sert le café du matin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFOS -->
+    <section class="section section-dark" id="infos" aria-labelledby="infos-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Horaires &amp; accès</p>
+          <h2 id="infos-title">Venez nous voir</h2>
+        </header>
+        <div class="infos-grid">
+          <div class="info-card">
+            <h3><svg class="ico"><use href="#i-clock"/></svg>Horaires</h3>
+            <table class="hours" id="hours">
+              <caption class="sr-only">Horaires d'ouverture de la semaine</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Lundi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="2"><th scope="row">Mardi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="3"><th scope="row">Mercredi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="4"><th scope="row">Jeudi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="5"><th scope="row">Vendredi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="6"><th scope="row">Samedi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="0"><th scope="row">Dimanche</th><td>8h30 – 17h00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="info-card">
+            <h3><svg class="ico"><use href="#i-pin"/></svg>Adresse</h3>
+            <address>12 Rue Gustave Eiffel<br>77170 Brie-Comte-Robert</address>
+            <ul class="facts">
+              <li><svg class="ico"><use href="#i-car"/></svg>Parking gratuit</li>
+              <li><svg class="ico"><use href="#i-wheel"/></svg>Entrée accessible en fauteuil roulant</li>
+            </ul>
+            <div class="info-actions">
+              <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Boras%2C+12+Rue+Gustave+Eiffel%2C+77170+Brie-Comte-Robert" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Itinéraire</a>
+              <a class="btn btn-outline" href="tel:+33954628631"><svg class="ico"><use href="#i-phone"/></svg>Appeler</a>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <iframe title="Plan d'accès au restaurant Boras" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Boras,+12+Rue+Gustave+Eiffel,+77170+Brie-Comte-Robert&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="brand-name">Boras</p>
+        <p class="muted">Brasserie maison · Brie-Comte-Robert</p>
+      </div>
+      <p class="muted">12 Rue Gustave Eiffel, 77170 Brie-Comte-Robert · <a href="tel:+33954628631">09 54 62 86 31</a></p>
+      <p class="muted small">© <span id="year">2026</span> Boras. Prix nets, service compris.</p>
+    </div>
+  </footer>
+
+  <!-- Barre mobile -->
+  <div class="mobile-bar">
+    <a class="btn btn-outline" href="tel:+33954628631"><svg class="ico"><use href="#i-phone"/></svg>Appeler</a>
+    <button class="btn btn-gold" type="button" data-open-menu><svg class="ico"><use href="#i-book"/></svg>La carte</button>
+  </div>
+
+  <!-- LA CARTE (fenêtre) -->
+  <dialog class="menu-dialog" id="carte" aria-labelledby="carte-title">
+    <div class="menu-card">
+      <div class="frame-corner tl"></div><div class="frame-corner tr"></div><div class="frame-corner bl"></div><div class="frame-corner br"></div>
+      <header class="menu-head">
+        <p class="eyebrow">Boras · Brasserie maison</p>
+        <h2 id="carte-title">La carte</h2>
+        <svg class="flourish" aria-hidden="true"><use href="#i-flourish"/></svg>
+        <button class="icon-btn menu-close" type="button" aria-label="Fermer la carte" data-close-menu><svg><use href="#i-close"/></svg></button>
+      </header>
+      <nav class="menu-tabs" role="tablist" aria-label="Catégories de la carte" id="menu-tabs"></nav>
+      <div class="menu-body" id="menu-body"></div>
+      <p class="menu-foot">Prix nets en euros. Plats selon arrivage : demandez les suggestions du jour en salle.</p>
+    </div>
+  </dialog>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    runtime: static
+    name: boras-brasserie
+    buildCommand: echo "Site statique, pas de build"
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
