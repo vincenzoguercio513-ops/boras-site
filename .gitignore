@@ -1,0 +1,7 @@
+# Fichiers de travail impeccable (non publiés)
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/config.local.json
+.impeccable/decision-payload.json
+.impeccable/brief-body.md

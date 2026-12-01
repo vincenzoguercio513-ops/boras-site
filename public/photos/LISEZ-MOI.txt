@@ -1,0 +1,12 @@
+Déposez ici les photos du restaurant (JPG, environ 1200 px de large).
+Tant qu'un fichier manque, le site affiche un dessin doré à sa place.
+
+vitrine-salle.jpg           Photo de la salle, vue à travers la vitrine (fond de l'enseigne)
+plat-piece-de-boeuf.jpg     Pièce de bœuf, frites maison
+plat-poulet-poivrons.jpg    Poulet sauté aux poivrons
+plat-burger.jpg             Burger maison
+plat-salade-boras.jpg       Salade Boras
+dessert-creme-brulee.jpg    Crème brûlée
+gouter-chocolat-chaud.jpg   Chocolat chaud
+
+Pour changer les légendes ou ajouter des photos : tableau PHOTOS dans main.js.

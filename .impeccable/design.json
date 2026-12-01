@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T12:00:00Z",
+  "title": "Design System: Boras",
+  "extensions": {
+    "colorMeta": {
+      "green": { "role": "primary", "displayName": "Bottle Green", "canonical": "#0e3a2c", "tonalRamp": ["oklch(15% 0.028 165)", "oklch(25% 0.041 165)", "oklch(35% 0.055 165)", "oklch(45% 0.055 165)", "oklch(58% 0.055 165)", "oklch(70% 0.05 165)", "oklch(82% 0.033 165)", "oklch(95% 0.016 165)"] },
+      "green-deep": { "role": "primary", "displayName": "Shadow Green", "canonical": "#082a1f", "tonalRamp": ["oklch(15% 0.022 165)", "oklch(25% 0.034 165)", "oklch(35% 0.045 165)", "oklch(45% 0.045 165)", "oklch(58% 0.045 165)", "oklch(70% 0.04 165)", "oklch(82% 0.027 165)", "oklch(95% 0.014 165)"] },
+      "green-glass": { "role": "primary", "displayName": "Dark Glass", "canonical": "#0b2f24", "tonalRamp": ["oklch(15% 0.022 165)", "oklch(25% 0.034 165)", "oklch(35% 0.045 165)", "oklch(45% 0.045 165)", "oklch(58% 0.045 165)", "oklch(70% 0.04 165)", "oklch(82% 0.027 165)", "oklch(95% 0.014 165)"] },
+      "gold": { "role": "secondary", "displayName": "Gold Leaf", "canonical": "#dcb75e", "tonalRamp": ["oklch(15% 0.058 85)", "oklch(25% 0.086 85)", "oklch(35% 0.115 85)", "oklch(45% 0.115 85)", "oklch(58% 0.115 85)", "oklch(70% 0.104 85)", "oklch(82% 0.069 85)", "oklch(95% 0.034 85)"] },
+      "gold-hi": { "role": "secondary", "displayName": "Leaf Highlight", "canonical": "#f0d48a", "tonalRamp": ["oklch(15% 0.05 90)", "oklch(25% 0.075 90)", "oklch(35% 0.1 90)", "oklch(45% 0.1 90)", "oklch(58% 0.1 90)", "oklch(70% 0.09 90)", "oklch(82% 0.06 90)", "oklch(95% 0.03 90)"] },
+      "gold-shade": { "role": "secondary", "displayName": "Leaf Shade", "canonical": "#6e4512", "tonalRamp": ["oklch(15% 0.042 65)", "oklch(25% 0.064 65)", "oklch(35% 0.085 65)", "oklch(45% 0.085 65)", "oklch(58% 0.085 65)", "oklch(70% 0.077 65)", "oklch(82% 0.051 65)", "oklch(95% 0.026 65)"] },
+      "brass": { "role": "secondary", "displayName": "Brass", "canonical": "#c49a45", "tonalRamp": ["oklch(15% 0.055 80)", "oklch(25% 0.082 80)", "oklch(35% 0.11 80)", "oklch(45% 0.11 80)", "oklch(58% 0.11 80)", "oklch(70% 0.099 80)", "oklch(82% 0.066 80)", "oklch(95% 0.033 80)"] },
+      "brass-hover": { "role": "secondary", "displayName": "Polished Brass", "canonical": "#d2a952", "tonalRamp": ["oklch(15% 0.055 80)", "oklch(25% 0.082 80)", "oklch(35% 0.11 80)", "oklch(45% 0.11 80)", "oklch(58% 0.11 80)", "oklch(70% 0.099 80)", "oklch(82% 0.066 80)", "oklch(95% 0.033 80)"] },
+      "brass-dark": { "role": "secondary", "displayName": "Brass Edge", "canonical": "#8a6522", "tonalRamp": ["oklch(15% 0.048 78)", "oklch(25% 0.071 78)", "oklch(35% 0.095 78)", "oklch(45% 0.095 78)", "oklch(58% 0.095 78)", "oklch(70% 0.086 78)", "oklch(82% 0.057 78)", "oklch(95% 0.028 78)"] },
+      "ink-on-brass": { "role": "secondary", "displayName": "Brass Ink", "canonical": "#1a1006", "tonalRamp": ["oklch(15% 0.01 70)", "oklch(25% 0.015 70)", "oklch(35% 0.02 70)", "oklch(45% 0.02 70)", "oklch(58% 0.02 70)", "oklch(70% 0.018 70)", "oklch(82% 0.012 70)", "oklch(95% 0.006 70)"] },
+      "red": { "role": "tertiary", "displayName": "Sign Red", "canonical": "#a3262a", "tonalRamp": ["oklch(15% 0.08 25)", "oklch(25% 0.12 25)", "oklch(35% 0.16 25)", "oklch(45% 0.16 25)", "oklch(58% 0.16 25)", "oklch(70% 0.144 25)", "oklch(82% 0.096 25)", "oklch(95% 0.048 25)"] },
+      "cream": { "role": "neutral", "displayName": "Cream", "canonical": "#f3ecdb", "tonalRamp": ["oklch(15% 0.011 88)", "oklch(25% 0.016 88)", "oklch(35% 0.022 88)", "oklch(45% 0.022 88)", "oklch(58% 0.022 88)", "oklch(70% 0.02 88)", "oklch(82% 0.013 88)", "oklch(95% 0.007 88)"] },
+      "cream-muted": { "role": "neutral", "displayName": "Muted Cream", "canonical": "#d9d2bf", "tonalRamp": ["oklch(15% 0.011 88)", "oklch(25% 0.016 88)", "oklch(35% 0.022 88)", "oklch(45% 0.022 88)", "oklch(58% 0.022 88)", "oklch(70% 0.02 88)", "oklch(82% 0.013 88)", "oklch(95% 0.007 88)"] },
+      "wall": { "role": "neutral", "displayName": "Gallery Wall", "canonical": "#e4e8e5", "tonalRamp": ["oklch(15% 0.003 160)", "oklch(25% 0.005 160)", "oklch(35% 0.006 160)", "oklch(45% 0.006 160)", "oklch(58% 0.006 160)", "oklch(70% 0.005 160)", "oklch(82% 0.004 160)", "oklch(95% 0.002 160)"] },
+      "wall-line": { "role": "neutral", "displayName": "Wall Joint", "canonical": "#ccd3cf", "tonalRamp": ["oklch(15% 0.004 160)", "oklch(25% 0.007 160)", "oklch(35% 0.009 160)", "oklch(45% 0.009 160)", "oklch(58% 0.009 160)", "oklch(70% 0.008 160)", "oklch(82% 0.005 160)", "oklch(95% 0.003 160)"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#15201b", "tonalRamp": ["oklch(15% 0.008 160)", "oklch(25% 0.011 160)", "oklch(35% 0.015 160)", "oklch(45% 0.015 160)", "oklch(58% 0.015 160)", "oklch(70% 0.014 160)", "oklch(82% 0.009 160)", "oklch(95% 0.004 160)"] },
+      "ink-soft": { "role": "neutral", "displayName": "Soft Ink", "canonical": "#46534d", "tonalRamp": ["oklch(15% 0.008 160)", "oklch(25% 0.011 160)", "oklch(35% 0.015 160)", "oklch(45% 0.015 160)", "oklch(58% 0.015 160)", "oklch(70% 0.014 160)", "oklch(82% 0.009 160)", "oklch(95% 0.004 160)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display (sign script)", "purpose": "The name \"Boras\" painted on the glass, with the signwriter's layered shade. Nowhere else." },
+      "painted-caps": { "displayName": "Painted Caps", "purpose": "Uppercase signage lines on the glass, separated by red lozenges outlined in gold." },
+      "headline": { "displayName": "Headline", "purpose": "Wall section titles and the directory board title." },
+      "title-script": { "displayName": "Title Script", "purpose": "Titles of signed objects: the menu card, the enamel plaque, the push plate label, the sign word." },
+      "price": { "displayName": "Price", "purpose": "Menu prices in red with tabular figures; the sticker price." },
+      "body": { "displayName": "Body", "purpose": "All running text, menu items and descriptions." },
+      "label": { "displayName": "Label", "purpose": "Valance nav, menu tabs, buttons." },
+      "sign-small": { "displayName": "Sign Small", "purpose": "Uppercase small print on physical objects only: the line under the sign word, the sticker's lines." }
+    },
+    "shadows": [
+      { "name": "glass-depth", "value": "inset 0 0 0 2px #6e4512, inset 0 0 50px rgba(0,0,0,.55)", "purpose": "The sign glass: leaf-shade keyline plus inner darkness." },
+      { "name": "door-depth", "value": "inset 0 0 40px rgba(0,0,0,.5)", "purpose": "The recessed door panel." },
+      { "name": "hung-case", "value": "0 14px 30px -12px rgba(21,32,27,.55)", "purpose": "The brass menu case hanging on the gallery wall." },
+      { "name": "hung-plaque", "value": "inset 0 0 0 5px #0e3a2c, inset 0 0 0 7px #f3ecdb, 0 10px 22px -12px rgba(21,32,27,.6)", "purpose": "Enamel plaque: cream inner keyline and a wall drop." },
+      { "name": "small-object", "value": "0 6px 14px rgba(0,0,0,.4)", "purpose": "The hanging sign." },
+      { "name": "sticker", "value": "0 6px 12px rgba(0,0,0,.3), inset 0 0 0 3px rgba(243,236,219,.6)", "purpose": "The formula sticker, with its cream inner ring." },
+      { "name": "push-plate", "value": "inset 0 0 0 4px #c49a45, inset 0 0 0 5px #8a6522, 0 4px 10px rgba(0,0,0,.35)", "purpose": "Engraved double keyline and a short drop on the brass plate." },
+      { "name": "menu-card-inset", "value": "inset 0 0 0 1px rgba(110,69,18,.35), inset 0 2px 8px rgba(0,0,0,.18)", "purpose": "The cream card seated inside the brass case." },
+      { "name": "valance-drop", "value": "drop-shadow(0 4px 3px rgba(0,0,0,.3))", "purpose": "Filter under the scalloped valance edge." },
+      { "name": "gilded-lettering", "value": "-1px -1px 0 #f0d48a, 2px 2px 0 #a3262a, 5px 5px 0 #6e4512, 6px 7px 10px rgba(0,0,0,.45)", "purpose": "text-shadow of the sign script on glass; painted caps use 1px 1px 0 #a3262a, 3px 3px 0 #6e4512. Gold lettering on green only." }
+    ],
+    "motion": [
+      { "name": "sign-swing", "value": "swing 2.4s cubic-bezier(.22,.61,.36,1) .4s both (9deg, -6deg, 3.5deg, -1.5deg, 0)", "purpose": "The system's only entrance animation: the hanging sign swings once on load." },
+      { "name": "sign-flip", "value": "transform .55s cubic-bezier(.16,1,.3,1)", "purpose": "The sign turns (rotateY 180deg) on tap to show the day's hours." },
+      { "name": "call-bar-slide", "value": "transform .35s cubic-bezier(.16,1,.3,1)", "purpose": "Mobile call bar slides up once the push plate leaves the viewport." },
+      { "name": "state-change", "value": ".2s ease-out", "purpose": "Background, colour and shadow changes on buttons, tabs and the push plate; the plate presses 1px on :active." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Removes the swing, all listed transitions and smooth scrolling." }
+    ],
+    "breakpoints": [
+      { "name": "base", "value": "0px" },
+      { "name": "tablet", "value": "720px" },
+      { "name": "desktop", "value": "1040px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Brass Button",
+      "kind": "button",
+      "refersTo": "button-brass",
+      "description": "Primary action in any group: brass hardware with a brass-edge border.",
+      "html": "<a class=\"ds-btn-brass\" href=\"#\">Itinéraire</a>",
+      "css": ".ds-btn-brass { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border-radius: 4px; font: 700 1rem/1.1 var(--f-text, 'Libre Franklin', Arial, sans-serif); text-decoration: none; color: #1a1006; background: var(--brass, #c49a45); border: 1px solid var(--brass-dark, #8a6522); transition: background-color .2s ease-out; } .ds-btn-brass:hover { background: #d2a952; } .ds-btn-brass:focus-visible { outline: 3px solid var(--green, #0e3a2c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action: a painted 2px green outline that fills green on hover.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">Appeler le 09 54 62 86 31</a>",
+      "css": ".ds-btn-line { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border-radius: 4px; font: 700 1rem/1.1 var(--f-text, 'Libre Franklin', Arial, sans-serif); text-decoration: none; color: var(--green, #0e3a2c); background: transparent; border: 2px solid var(--green, #0e3a2c); transition: background-color .2s ease-out, color .2s ease-out; } .ds-btn-line:hover { background: var(--green, #0e3a2c); color: var(--cream, #f3ecdb); } .ds-btn-line:focus-visible { outline: 3px solid var(--green, #0e3a2c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Valance Navigation",
+      "kind": "nav",
+      "refersTo": "valance-nav",
+      "description": "The nav painted on the awning's cream valance, under green and cream stripes, ending in alternating scallops.",
+      "html": "<div class=\"ds-awning\"><div class=\"ds-stripes\"></div><nav class=\"ds-valance\"><a href=\"#\">La carte</a><a href=\"#\">Les plats</a><a href=\"#\">Venir</a><a class=\"ds-valance-tel\" href=\"#\">09 54 62 86 31</a></nav></div>",
+      "css": ".ds-awning { background: var(--green-deep, #082a1f); padding-bottom: 18px; } .ds-stripes { height: 64px; border-top: 6px solid var(--green-deep, #082a1f); background: linear-gradient(rgba(0,0,0,.38), rgba(0,0,0,0) 45%, rgba(255,255,255,.06) 100%), repeating-linear-gradient(90deg, var(--green, #0e3a2c) 0 36px, var(--cream, #f3ecdb) 36px 72px); } .ds-valance { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; padding: 6px 16px 8px; background: var(--cream, #f3ecdb); color: var(--green, #0e3a2c); font: 700 .9375rem var(--f-text, 'Libre Franklin', Arial, sans-serif); } .ds-valance::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 18px; background: radial-gradient(circle at 18px 0, #0e3a2c 17px, transparent 18px) 0 0 / 72px 18px repeat-x, radial-gradient(circle at 54px 0, #f3ecdb 17px, transparent 18px) 0 0 / 72px 18px repeat-x; filter: drop-shadow(0 4px 3px rgba(0,0,0,.3)); } .ds-valance a { color: inherit; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; } .ds-valance a:hover { text-decoration: underline; text-underline-offset: 3px; } .ds-valance a:focus-visible { outline: 3px solid #0e3a2c; outline-offset: 3px; } .ds-valance-tel { margin-left: auto; }"
+    },
+    {
+      "name": "Hanging Sign",
+      "kind": "custom",
+      "refersTo": "hang-sign",
+      "description": "Signature: the open/closed sign on the door. Swings once on load, flips on tap to show the day's hours.",
+      "html": "<button class=\"ds-sign\" type=\"button\" aria-pressed=\"false\" onclick=\"this.setAttribute('aria-pressed', this.getAttribute('aria-pressed') !== 'true')\"><span class=\"ds-sign-face ds-sign-front\"><span class=\"ds-sign-word\">Ouvert</span><span class=\"ds-sign-small\">jusqu'à 20h30</span></span><span class=\"ds-sign-face ds-sign-back\"><span class=\"ds-sign-small\">Aujourd'hui</span><span class=\"ds-sign-hours\">8h30 – 20h30</span></span></button>",
+      "css": ".ds-sign { position: relative; width: 210px; height: 92px; border: 0; padding: 0; background: none; cursor: pointer; perspective: 600px; transform-origin: 50% -30px; animation: ds-swing 2.4s cubic-bezier(.22,.61,.36,1) .4s both; } @keyframes ds-swing { 0% { transform: rotate(9deg); } 25% { transform: rotate(-6deg); } 50% { transform: rotate(3.5deg); } 72% { transform: rotate(-1.5deg); } 100% { transform: rotate(0); } } .ds-sign-face { position: absolute; inset: 0; display: grid; place-content: center; gap: 2px; background: var(--cream, #f3ecdb); border: 3px solid var(--red, #a3262a); border-radius: 6px; box-shadow: 0 6px 14px rgba(0,0,0,.4); backface-visibility: hidden; transition: transform .55s cubic-bezier(.16,1,.3,1); } .ds-sign-back { transform: rotateY(180deg); } .ds-sign[aria-pressed='true'] .ds-sign-front { transform: rotateY(-180deg); } .ds-sign[aria-pressed='true'] .ds-sign-back { transform: rotateY(0); } .ds-sign-word { font: 400 2.5rem/1 var(--f-script, 'Yesteryear', cursive); color: var(--red, #a3262a); } .ds-sign-small { font: 700 .8125rem/1.2 var(--f-text, 'Libre Franklin', Arial, sans-serif); color: var(--ink, #15201b); text-transform: uppercase; letter-spacing: .06em; } .ds-sign-hours { font: 400 1.6rem/1.1 var(--f-caps, 'Rozha One', serif); color: var(--red, #a3262a); } .ds-sign:focus-visible { outline: 3px solid var(--gold, #dcb75e); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-sign { animation: none; } .ds-sign-face { transition: none; } }"
+    },
+    {
+      "name": "Push Plate",
+      "kind": "button",
+      "refersTo": "push-plate",
+      "description": "The primary call action: a brass door plate with an engraved double keyline.",
+      "html": "<a class=\"ds-plate\" href=\"#\"><svg class=\"ds-plate-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/></svg><span class=\"ds-plate-label\">Appeler</span><span class=\"ds-plate-num\">09 54 62 86 31</span></a>",
+      "css": ".ds-plate { width: 100%; max-width: 300px; display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 14px; padding: 14px 18px; text-decoration: none; color: #1a1006; border-radius: 4px; border: 1px solid var(--brass-dark, #8a6522); background: var(--brass, #c49a45); box-shadow: inset 0 0 0 4px #c49a45, inset 0 0 0 5px #8a6522, 0 4px 10px rgba(0,0,0,.35); transition: background-color .2s ease-out, transform .15s ease-out; } .ds-plate:hover { background: #d2a952; box-shadow: inset 0 0 0 4px #d2a952, inset 0 0 0 5px #8a6522, 0 4px 10px rgba(0,0,0,.35); } .ds-plate:active { transform: translateY(1px); } .ds-plate:focus-visible { outline: 3px solid var(--gold, #dcb75e); outline-offset: 3px; } .ds-plate-ico { grid-row: span 2; width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-plate-label { font: 400 1.9rem/1 var(--f-script, 'Yesteryear', cursive); } .ds-plate-num { font: 800 1.125rem/1.2 var(--f-text, 'Libre Franklin', Arial, sans-serif); font-variant-numeric: tabular-nums; letter-spacing: .02em; }"
+    },
+    {
+      "name": "Menu Case with Tabs",
+      "kind": "card",
+      "refersTo": "menu-case",
+      "description": "Brass frame holding the cream menu card: script title, outlined category tabs, rows with red painted prices, and the formula sticker on the corner.",
+      "html": "<div class=\"ds-case\"><div class=\"ds-card\"><h2 class=\"ds-card-title\">La carte</h2><div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Salades</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Grillades &amp; plats</button></div><ul class=\"ds-rows\"><li class=\"ds-row\"><span class=\"ds-name\">Salade Boras</span><span class=\"ds-price\">14,00 €</span><span class=\"ds-desc\">Salade mixte, noix, raisins secs, fromage blanc</span></li><li class=\"ds-row\"><span class=\"ds-name\">Entrecôte</span><span class=\"ds-price ds-none\">en salle</span><span class=\"ds-desc\">Avec du riz</span></li></ul></div><p class=\"ds-sticker\"><span class=\"ds-sticker-small\">Le midi</span><span class=\"ds-sticker-price\">19 €</span><span class=\"ds-sticker-small\">entrée · plat · dessert</span></p></div>",
+      "css": ".ds-case { position: relative; max-width: 520px; padding: 14px; border-radius: 3px; background: var(--brass, #c49a45); border: 1px solid var(--brass-dark, #8a6522); box-shadow: 0 14px 30px -12px rgba(21,32,27,.55); } .ds-card { background: var(--cream, #f3ecdb); padding: 26px 18px 20px; box-shadow: inset 0 0 0 1px rgba(110,69,18,.35), inset 0 2px 8px rgba(0,0,0,.18); color: var(--ink, #15201b); font: 400 1.0625rem/1.6 var(--f-text, 'Libre Franklin', Arial, sans-serif); } .ds-card-title { margin: 0; padding-bottom: 12px; border-bottom: 2px solid var(--green, #0e3a2c); font: 400 3rem/1 var(--f-script, 'Yesteryear', cursive); color: var(--green, #0e3a2c); } .ds-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 0 10px; } .ds-tab { min-height: 44px; padding: 8px 14px; border-radius: 3px; border: 1.5px solid var(--green, #0e3a2c); background: transparent; color: var(--green, #0e3a2c); font: 700 .9375rem var(--f-text, 'Libre Franklin', Arial, sans-serif); cursor: pointer; transition: background-color .2s ease-out, color .2s ease-out; } .ds-tab:hover { background: rgba(14,58,44,.08); } .ds-tab[aria-selected='true'] { background: var(--green, #0e3a2c); color: var(--cream, #f3ecdb); } .ds-tab:focus-visible { outline: 3px solid var(--green, #0e3a2c); outline-offset: 3px; } .ds-rows { list-style: none; margin: 0; padding: 0; } .ds-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1px dashed rgba(14,58,44,.3); } .ds-name { font-weight: 700; } .ds-desc { grid-column: 1; color: var(--ink-soft, #46534d); font-size: .9375rem; line-height: 1.4; } .ds-price { grid-row: 1; grid-column: 2; font: 400 1.25rem/1 var(--f-caps, 'Rozha One', serif); color: var(--red, #a3262a); font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-price.ds-none { font: italic 500 .875rem/1.2 var(--f-text, 'Libre Franklin', Arial, sans-serif); color: var(--ink-soft, #46534d); } .ds-sticker { position: absolute; top: -26px; right: -8px; width: 112px; height: 112px; margin: 0; border-radius: 50%; display: grid; place-content: center; text-align: center; background: var(--red, #a3262a); color: var(--cream, #f3ecdb); transform: rotate(10deg); box-shadow: 0 6px 12px rgba(0,0,0,.3), inset 0 0 0 3px rgba(243,236,219,.6); } .ds-sticker-small { font: 700 .6875rem/1.15 var(--f-text, 'Libre Franklin', Arial, sans-serif); text-transform: uppercase; letter-spacing: .06em; } .ds-sticker-price { font: 400 2.2rem/1 var(--f-caps, 'Rozha One', serif); }"
+    },
+    {
+      "name": "Enamel Plaque",
+      "kind": "card",
+      "refersTo": "enamel-plaque",
+      "description": "A green enamel plate screwed to the wall: cream keyline, screw heads, gold script title, practical facts.",
+      "html": "<aside class=\"ds-enamel\"><h3>Bon à savoir</h3><dl><div><dt>Parking</dt><dd>Gratuit, celui de l'Hyper U</dd></div><div><dt>Accès</dt><dd>Entrée accessible en fauteuil roulant</dd></div></dl></aside>",
+      "css": ".ds-enamel { position: relative; max-width: 440px; background: var(--green, #0e3a2c); color: var(--cream, #f3ecdb); border-radius: 14px; padding: 26px 26px 18px; font: 400 1.0625rem/1.6 var(--f-text, 'Libre Franklin', Arial, sans-serif); box-shadow: inset 0 0 0 5px #0e3a2c, inset 0 0 0 7px #f3ecdb, 0 10px 22px -12px rgba(21,32,27,.6); } .ds-enamel::before, .ds-enamel::after { content: ''; position: absolute; top: 12px; width: 9px; height: 9px; border-radius: 50%; background: #b9bdb6; box-shadow: inset 0 0 0 1px #7c817a; } .ds-enamel::before { left: 12px; } .ds-enamel::after { right: 12px; } .ds-enamel h3 { font: 400 2rem/1 var(--f-script, 'Yesteryear', cursive); color: var(--gold, #dcb75e); text-align: center; margin: 4px 0 12px; } .ds-enamel dl { margin: 0; } .ds-enamel dl div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 9px 0; border-top: 1px solid rgba(243,236,219,.22); } .ds-enamel dt { font-weight: 800; color: var(--gold-hi, #f0d48a); } .ds-enamel dd { margin: 0; }"
+    },
+    {
+      "name": "Photo Slot",
+      "kind": "custom",
+      "refersTo": "display-case",
+      "description": "A 4:3 slot in the green display case: gold line drawing in a dashed outline until the real photo arrives, caption on a green gradient.",
+      "html": "<figure class=\"ds-slot\"><span class=\"ds-slot-draw\"><svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M8 34h48l-4 12c-1 4-5 6-9 6H21c-4 0-8-2-9-6Z\"/><ellipse cx=\"32\" cy=\"34\" rx=\"24\" ry=\"6\"/><path d=\"M18 33l6-2 5 2 6-2 5 2 6-2\"/></svg><span class=\"ds-slot-tag\">Photo à venir</span></span><figcaption>Crème brûlée</figcaption></figure>",
+      "css": ".ds-slot { margin: 0; position: relative; width: 280px; aspect-ratio: 4 / 3; overflow: hidden; background: var(--green-glass, #0b2f24); border: 8px solid var(--green, #0e3a2c); } .ds-slot-draw { position: absolute; inset: 10px; display: grid; place-items: center; align-content: center; gap: 10px; border: 1.5px dashed rgba(220,183,94,.45); } .ds-slot-draw svg { width: 84px; height: 84px; fill: none; stroke: var(--gold, #dcb75e); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; opacity: .85; } .ds-slot-tag { font: 700 .75rem/1 var(--f-text, 'Libre Franklin', Arial, sans-serif); text-transform: uppercase; letter-spacing: .08em; color: var(--gold, #dcb75e); opacity: .9; } .ds-slot figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 10px 8px; background: linear-gradient(transparent, rgba(8,42,31,.92)); color: var(--cream, #f3ecdb); font: 700 .875rem/1.3 var(--f-text, 'Libre Franklin', Arial, sans-serif); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Painted Shopfront",
+    "overview": "The page is Boras's front in the shopping-centre gallery, drawn once and at full size: a green and cream striped awning, a bottle-green painted front, dark glass with gold-leaf sign lettering, a door with a hanging open/closed sign and a brass push plate, and, below, the cool pale gallery wall on which the brass menu case, an enamel plaque and a display case are mounted. Every container is a named shop object; nothing is a generic card.\n\nThe mood is warm, plain and family-run: traditional French signwriting without nostalgia props, set text that reads like a printed notice. Density is low and phone-first; each object holds one job (the sign says whether it is open, the plate calls, the case holds the menu). Depth is physical (frames, glass, objects hung on a wall), not interface elevation. The one confirmed visual rejection is the category default: a full-bleed food photo hero over a grid of cards.",
+    "keyCharacteristics": [
+      "Two zones: green painted shopfront above, cool gallery wall below.",
+      "Three typographic hands: script for names, painted Didone caps for signage and prices, Franklin for everything read.",
+      "Gold leaf is reserved for lettering painted on green.",
+      "Brass is the material of things you press and the frames that hold the menu.",
+      "One motion in the whole system: the hanging sign swings once."
+    ],
+    "rules": [
+      { "name": "The Shopfront Above, Wall Below Rule", "body": "Green owns the top of the page (awning, glass, door). Below it the field is the gallery wall; green returns only as objects mounted on that wall (plaque, directory, display case, map frame) and as the shadow-green sill and call bar at the threshold, never as a full-width band mid-page.", "section": "colors" },
+      { "name": "The Gold Leaf Rule", "body": "Gold is lettering painted on green, or the focus ring. Never gold text on cream or on the wall.", "section": "colors" },
+      { "name": "The Red Is Ink Rule", "body": "Red marks prices, the open sign and the formula sticker. No red field larger than the sticker.", "section": "colors" },
+      { "name": "The Three Hands Rule", "body": "Script for names and signed objects, painted caps for signage and prices, Franklin for everything read. Never set a sentence in either display face.", "section": "typography" },
+      { "name": "The Signwriter's Shade Rule", "body": "Gilded lettering on glass carries the painter's layered shade: a gold-hi highlight at -1px -1px, a red keyline offset, a deeper gold-shade offset, then a soft drop. It belongs to gold lettering on green and nowhere else; Franklin text and anything on the wall stay unshaded.", "section": "typography" },
+      { "name": "The Hung Object Rule", "body": "Things on the front are recessed (inset shadow); things on the wall hang (soft negative-spread drop). Nothing floats without a reason a real shop would give it.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do build every new container as a named shop object (case, board, plaque, vinyl, sticker) in the existing materials: green paint, glass, brass, enamel, cream card.",
+      "Do keep the primary action in brass and the phone number one tap away on every viewport.",
+      "Do set prices in red painted caps with tabular figures, and write \"en salle\" in italic soft-ink Franklin when a price is unknown.",
+      "Do keep gold leaf for lettering on green, with the signwriter's layered shade on the glass.",
+      "Do keep interactive targets at 44px minimum and remove the swing and all transitions under `prefers-reduced-motion`.",
+      "Do use the 720px and 1040px breakpoints and the fluid gutter (clamp(16px, 4vw, 48px))."
+    ],
+    "donts": [
+      "Don't replace the shopfront with a full-bleed food photo hero over a grid of cards.",
+      "Don't add a second entrance animation, scroll reveal or looping motion; the sign's single swing is the system's only animation.",
+      "Don't put gold text on cream or on the gallery wall.",
+      "Don't set a sentence in Yesteryear or Rozha One.",
+      "Don't paint the gallery wall green full-width; between the shopfront and the sill, green appears only as mounted objects.",
+      "Don't introduce colours outside the token set."
+    ]
+  }
+}
