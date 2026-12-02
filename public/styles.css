@@ -284,6 +284,7 @@ svg { display: block; }
 
 /* Dans l'assiette */
 .wall-plates { background: var(--wall); border-top: 1px solid var(--wall-line); }
+.wall-info { padding-top: 0; }
 .display-case {
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
   padding: 10px; background: var(--green-deep); border: 8px solid var(--green);
