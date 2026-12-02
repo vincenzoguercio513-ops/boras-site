@@ -158,9 +158,16 @@
           <a class="btn btn-line" href="tel:+33954628631">Appeler le 09 54 62 86 31</a>
         </div>
       </div>
-      <div class="map">
-        <iframe title="Plan d'accès à Boras, galerie Hyper U de Brie-Comte-Robert" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=Boras,+12+Rue+Gustave+Eiffel,+77170+Brie-Comte-Robert&output=embed"></iframe>
+      <div class="map" id="map">
+        <!-- Rien n'est chargé depuis Google tant que le visiteur n'a pas accepté -->
+        <div class="map-consent" id="map-consent">
+          <p class="map-consent-title">Plan Google Maps</p>
+          <p>Pour afficher le plan, ce site doit charger Google Maps. Google dépose alors des cookies et reçoit votre adresse IP.
+            <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Politique de confidentialité de Google</a></p>
+          <button class="btn btn-brass" type="button" id="map-accept">Accepter et afficher le plan</button>
+          <label class="map-remember"><input type="checkbox" id="map-remember"> Retenir mon choix sur cet appareil</label>
+          <p class="map-alt">Sans accepter : <a href="https://www.google.com/maps/dir/?api=1&destination=Boras%2C+12+Rue+Gustave+Eiffel%2C+77170+Brie-Comte-Robert" target="_blank" rel="noopener">ouvrir l'itinéraire dans un nouvel onglet</a>.</p>
+        </div>
       </div>
     </section>
     </div>
@@ -169,6 +176,8 @@
 
   <footer class="sill">
     <p><span class="sill-name">Boras</span> Bar brasserie, grillades et sandwichs. Galerie Hyper U, Brie-Comte-Robert.</p>
+    <p class="sill-cookies">Ce site n'utilise aucun cookie. Seul le plan Google Maps en dépose, et seulement si vous l'acceptez.
+      <button class="link-btn" type="button" id="map-revoke" hidden>Retirer mon accord pour Google Maps</button></p>
   </footer>
 
   <div class="call-bar">

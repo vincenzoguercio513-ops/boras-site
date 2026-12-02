@@ -117,6 +117,31 @@ updateSign();
 setInterval(updateSign, 60000);
 sign.addEventListener("click", () => sign.setAttribute("aria-pressed", sign.getAttribute("aria-pressed") !== "true"));
 
+/* --- Plan Google Maps : chargé seulement après accord du visiteur --- */
+const CONSENT_KEY = "boras-consent-google-maps";
+const MAP_SRC = "https://www.google.com/maps?q=Boras,+12+Rue+Gustave+Eiffel,+77170+Brie-Comte-Robert&output=embed";
+const mapBox = document.getElementById("map");
+const revokeBtn = document.getElementById("map-revoke");
+const stored = () => { try { return localStorage.getItem(CONSENT_KEY) === "oui"; } catch { return false; } };
+function loadMap() {
+  const iframe = document.createElement("iframe");
+  iframe.title = "Plan d'accès à Boras, galerie Hyper U de Brie-Comte-Robert";
+  iframe.referrerPolicy = "no-referrer-when-downgrade";
+  iframe.src = MAP_SRC;
+  mapBox.replaceChildren(iframe);
+}
+document.getElementById("map-accept").addEventListener("click", () => {
+  if (document.getElementById("map-remember").checked) {
+    try { localStorage.setItem(CONSENT_KEY, "oui"); revokeBtn.hidden = false; } catch {}
+  }
+  loadMap();
+});
+revokeBtn.addEventListener("click", () => {
+  try { localStorage.removeItem(CONSENT_KEY); } catch {}
+  location.reload();
+});
+if (stored()) { revokeBtn.hidden = false; loadMap(); }
+
 /* --- Barre d'appel : apparaît une fois la porte dépassée --- */
 const bar = document.querySelector(".call-bar");
 const plate = document.querySelector(".push-plate");
