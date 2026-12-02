@@ -51,6 +51,7 @@ const panelsEl = document.getElementById("menu-panels");
 tabsEl.innerHTML = MENU.map((c, i) => `<button class="menu-tab" role="tab" type="button" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${c.label}</button>`).join("");
 panelsEl.innerHTML = MENU.map((c, i) => `
   <section class="menu-panel" role="tabpanel" id="panel-${c.id}" aria-labelledby="tab-${c.id}" tabindex="0" ${i === 0 ? "" : "hidden"}>
+    <h3 class="menu-panel-title">${c.label}</h3>
     ${c.intro ? `<p class="menu-panel-intro">${c.intro}</p>` : ""}
     <ul class="menu-list">
       ${c.items.map((it) => `
