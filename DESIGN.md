@@ -1,154 +1,185 @@
 ---
 name: Boras
-description: The painted shopfront of a family brasserie in the Hyper U gallery, Brie-Comte-Robert.
+description: The category-standard grill-brasserie site, built with chain-level care, for a family brasserie in the Hyper U gallery of Brie-Comte-Robert.
 colors:
-  green: "#0e3a2c"
-  green-deep: "#082a1f"
-  green-glass: "#0b2f24"
-  cream: "#f3ecdb"
-  cream-muted: "#d9d2bf"
-  gold: "#dcb75e"
-  gold-hi: "#f0d48a"
-  gold-shade: "#6e4512"
-  red: "#a3262a"
-  brass: "#c49a45"
-  brass-hover: "#d2a952"
-  brass-dark: "#8a6522"
-  ink-on-brass: "#1a1006"
-  wall: "#e4e8e5"
-  wall-line: "#ccd3cf"
-  ink: "#15201b"
-  ink-soft: "#46534d"
+  grill-red: "#b3261e"
+  grill-red-deep: "#8f1c16"
+  anthracite: "#1f1c1a"
+  anthracite-raised: "#2d2926"
+  white: "#ffffff"
+  warm-paper: "#f6f3ee"
+  hairline: "#e6e0d7"
+  mustard: "#f2b134"
+  ink: "#1f1c1a"
+  muted-ink: "#5d554e"
+  on-dark-muted: "#cfc7bd"
+  on-red-muted: "#fbe3df"
+  open-green: "#4cc17a"
+  closed-red: "#e2564b"
 typography:
   display:
-    fontFamily: "Yesteryear, Brush Script MT, cursive"
-    fontSize: "clamp(5.5rem, 27vw, 13rem)"
-    fontWeight: 400
-    lineHeight: 0.95
-  painted-caps:
-    fontFamily: "Rozha One, Bodoni 72, Didot, serif"
-    fontSize: "clamp(1.25rem, 5.5vw, 2.6rem)"
-    fontWeight: 400
-    lineHeight: 1
-    letterSpacing: "0.08em"
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "clamp(2.9rem, 12vw, 5.6rem)"
+    fontWeight: 700
+    lineHeight: 1.02
+    letterSpacing: "0.01em"
   headline:
-    fontFamily: "Rozha One, Bodoni 72, Didot, serif"
-    fontSize: "clamp(2.2rem, 7vw, 3.6rem)"
-    fontWeight: 400
-    lineHeight: 1
-  title-script:
-    fontFamily: "Yesteryear, Brush Script MT, cursive"
-    fontSize: "clamp(2.6rem, 9vw, 3.8rem)"
-    fontWeight: 400
-    lineHeight: 1
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "clamp(2.4rem, 8vw, 3.6rem)"
+    fontWeight: 700
+    lineHeight: 1.02
+    letterSpacing: "0.01em"
+  title:
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "1.6rem"
+    fontWeight: 700
+    lineHeight: 1.02
+    letterSpacing: "0.01em"
+  title-sm:
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "1.3rem"
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: "0.02em"
   price:
-    fontFamily: "Rozha One, Bodoni 72, Didot, serif"
-    fontSize: "1.25rem"
-    fontWeight: 400
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "1.5rem"
+    fontWeight: 700
     lineHeight: 1
     fontFeature: "tnum"
+  price-display:
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "3.2rem"
+    fontWeight: 700
+    lineHeight: 1
+  wordmark:
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "2rem"
+    fontWeight: 700
+    lineHeight: 0.9
+    letterSpacing: "0.02em"
+  label:
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "1.0625rem"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "0.04em"
+  body-lead:
+    fontFamily: "Barlow, Arial, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 400
+    lineHeight: 1.6
   body:
-    fontFamily: "Libre Franklin, Franklin Gothic Medium, Arial, sans-serif"
+    fontFamily: "Barlow, Arial, sans-serif"
     fontSize: "1.0625rem"
     fontWeight: 400
     lineHeight: 1.6
-  label:
-    fontFamily: "Libre Franklin, Franklin Gothic Medium, Arial, sans-serif"
-    fontSize: "0.9375rem"
+  body-strong:
+    fontFamily: "Barlow, Arial, sans-serif"
+    fontSize: "1.125rem"
     fontWeight: 700
-    lineHeight: 1.1
-  sign-small:
-    fontFamily: "Libre Franklin, Franklin Gothic Medium, Arial, sans-serif"
-    fontSize: "0.8125rem"
-    fontWeight: 700
-    lineHeight: 1.2
-    letterSpacing: "0.06em"
+    lineHeight: 1.6
+  body-sm:
+    fontFamily: "Barlow, Arial, sans-serif"
+    fontSize: "0.9688rem"
+    fontWeight: 400
+    lineHeight: 1.45
+  legal:
+    fontFamily: "Barlow, Arial, sans-serif"
+    fontSize: "0.8438rem"
+    fontWeight: 400
+    lineHeight: 1.6
 rounded:
-  case: "3px"
-  plate: "4px"
-  sign: "6px"
-  enamel: "14px"
-  round: "50%"
+  md: "8px"
+  pill: "999px"
 spacing:
-  gutter: "clamp(16px, 4vw, 48px)"
-  gap-sm: "10px"
-  gap-md: "24px"
-  section: "56px"
-  frame: "8px"
+  gutter: "16px"
+  gap-xs: "8px"
+  gap-sm: "12px"
+  gap-md: "16px"
+  gap-lg: "24px"
+  gap-xl: "28px"
+  section: "64px"
+  section-lg: "88px"
+  container: "1180px"
 components:
-  button-brass:
-    backgroundColor: "{colors.brass}"
-    textColor: "{colors.ink-on-brass}"
+  button-primary:
+    backgroundColor: "{colors.grill-red}"
+    textColor: "{colors.white}"
     typography: "{typography.label}"
-    rounded: "{rounded.plate}"
+    rounded: "{rounded.md}"
     padding: "12px 22px"
     height: "48px"
-  button-brass-hover:
-    backgroundColor: "{colors.brass-hover}"
-  button-line:
+  button-primary-hover:
+    backgroundColor: "{colors.grill-red-deep}"
+    textColor: "{colors.white}"
+  button-white:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.anthracite}"
+    typography: "{typography.label}"
+    rounded: "{rounded.md}"
+    padding: "12px 22px"
+    height: "48px"
+  button-outline-dark:
     backgroundColor: "transparent"
-    textColor: "{colors.green}"
+    textColor: "{colors.anthracite}"
     typography: "{typography.label}"
-    rounded: "{rounded.plate}"
+    rounded: "{rounded.md}"
     padding: "12px 22px"
     height: "48px"
-  button-line-hover:
-    backgroundColor: "{colors.green}"
-    textColor: "{colors.cream}"
-  valance-nav:
-    backgroundColor: "{colors.cream}"
-    textColor: "{colors.green}"
-    typography: "{typography.label}"
-    padding: "6px 16px 8px"
-  push-plate:
-    backgroundColor: "{colors.brass}"
-    textColor: "{colors.ink-on-brass}"
-    rounded: "{rounded.plate}"
-    padding: "14px 18px"
-    width: "300px"
-  push-plate-hover:
-    backgroundColor: "{colors.brass-hover}"
-  hang-sign:
-    backgroundColor: "{colors.cream}"
-    textColor: "{colors.red}"
-    rounded: "{rounded.sign}"
-    width: "210px"
-    height: "92px"
-  menu-case:
-    backgroundColor: "{colors.brass}"
-    rounded: "{rounded.case}"
-    padding: "14px"
-  menu-card:
-    backgroundColor: "{colors.cream}"
-    textColor: "{colors.ink}"
-    padding: "26px 18px 20px"
+  button-outline-dark-hover:
+    backgroundColor: "{colors.anthracite}"
+    textColor: "{colors.white}"
+  button-lg:
+    padding: "14px 28px"
+    height: "54px"
+  button-sm:
+    padding: "10px 16px"
+    height: "44px"
   menu-tab:
-    backgroundColor: "transparent"
-    textColor: "{colors.green}"
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.ink}"
     typography: "{typography.label}"
-    rounded: "{rounded.case}"
-    padding: "8px 14px"
+    rounded: "{rounded.pill}"
+    padding: "10px 18px"
     height: "44px"
   menu-tab-selected:
-    backgroundColor: "{colors.green}"
-    textColor: "{colors.cream}"
-  sticker:
-    backgroundColor: "{colors.red}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.round}"
-    size: "112px"
-  enamel-plaque:
-    backgroundColor: "{colors.green}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.enamel}"
-    padding: "26px 26px 18px"
-  directory:
-    backgroundColor: "{colors.green}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.plate}"
-    padding: "28px 22px"
+    backgroundColor: "{colors.anthracite}"
+    textColor: "{colors.white}"
+  status-chip:
+    backgroundColor: "rgba(255,255,255,0.12)"
+    textColor: "{colors.white}"
+    rounded: "{rounded.pill}"
+    padding: "8px 14px"
+  formula-card:
+    backgroundColor: "{colors.anthracite}"
+    textColor: "{colors.white}"
+    rounded: "{rounded.md}"
+    padding: "18px 22px"
+  perks-band:
+    backgroundColor: "{colors.grill-red}"
+    textColor: "{colors.white}"
+    padding: "18px 0"
+  info-block:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.md}"
+    padding: "24px 22px"
+  info-block-call:
+    backgroundColor: "{colors.anthracite}"
+    textColor: "{colors.white}"
+    rounded: "{rounded.md}"
+    padding: "24px 22px"
+  topbar:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.ink}"
+    height: "64px"
+  footer:
+    backgroundColor: "{colors.anthracite}"
+    textColor: "{colors.on-dark-muted}"
+    padding: "48px 0 96px"
   call-bar:
-    backgroundColor: "{colors.green-deep}"
+    backgroundColor: "{colors.white}"
     padding: "10px 12px"
 ---
 
@@ -156,159 +187,168 @@ components:
 
 ## Overview
 
-**Creative North Star: "The Painted Shopfront"**
+**Creative North Star: "The Well-Run Grill House"**
 
-The page is Boras's front in the shopping-centre gallery, drawn once and at full size: a green and cream striped awning, a bottle-green painted front, dark glass with gold-leaf sign lettering, a door with a hanging open/closed sign and a brass push plate, and, below, the cool pale gallery wall on which the brass menu case, an enamel plaque and a display case are mounted. Every container is a named shop object; nothing is a generic card.
+Boras looks like the restaurant site a visitor already knows how to use: a white sticky bar with a red wordmark and a red phone button, a dark full-bleed photo hero with one plain promise and two big actions, a red band of three reasons to come, then the menu with prices. The direction is the category standard on purpose (the user's standing canon preference), executed at the craft level of a polished grill-chain site. Familiarity is the feature; trust comes from clarity, big targets and real prices, not from novelty.
 
-The mood is warm, plain and family-run: traditional French signwriting without nostalgia props, set text that reads like a printed notice. Density is low and phone-first; each object holds one job (the sign says whether it is open, the plate calls, the case holds the menu). Depth is physical (frames, glass, objects hung on a wall), not interface elevation. The one confirmed visual rejection is the category default: a full-bleed food photo hero over a grid of cards.
+The world is commercial and warm at once. Grill red carries every action and every price; warm anthracite holds the heavy moments (hero, formula card, call block, footer); white and a warm paper tone alternate down the page so sections read as clean counters. Mustard is a highlight, never a surface. Headings are condensed, bold and uppercase, like a printed menu board; body copy is a plain, open sans that reads easily on a phone at lunchtime.
+
+Density is moderate and phone-first: one column, 44px minimum targets, a fixed call bar that appears once the hero's buttons scroll away. Nothing moves for show. Photo slots are part of the system: every image has a drawn placeholder ground, so the page is complete before the owners supply photos.
+
+Confirmed rejections (from the user, durable): the dark black-and-gold page, the white tile with pink blocks, the painted green shopfront.
 
 **Key Characteristics:**
-- Two zones: green painted shopfront above, cool gallery wall below.
-- Three typographic hands: script for names, painted Didone caps for signage and prices, Franklin for everything read.
-- Gold leaf is reserved for lettering painted on green.
-- Brass is the material of things you press and the frames that hold the menu.
-- One motion in the whole system: the hanging sign swings once.
+- Category-standard layout, recognisable at a glance: sticky bar, photo hero, perks band, tabbed menu, gallery, practical info, map, footer.
+- Grill red for actions and prices, anthracite for weight, white and warm paper alternating, mustard for highlights only.
+- Barlow Condensed 700 uppercase for every heading and button label; Barlow for reading.
+- Flat surfaces, hairline borders, 8px corners, pill tabs and chips.
+- A short red bar under each section title.
+- Phone-first: one-thumb actions, a bottom call bar under 1040px.
 
 ## Colors
 
-A bottle-green shopfront with gold leaf, a red keyline and brass fittings, standing against a cool, almost colourless gallery wall.
+A warm commercial palette: one decisive red, one warm near-black, two light grounds, and a mustard accent that only appears against dark or red.
 
 ### Primary
-- **Bottle Green** (green): the painted front, the menu tabs' selected state, the enamel plaque, the directory board, the line-button stroke. The colour that says "this is Boras".
-- **Shadow Green** (green-deep): awning box, the 8px frames around glass and door, the footer sill, the call bar. Always the frame, never the field.
-- **Dark Glass** (green-glass): behind the glass lettering, inside the door, empty photo slots and the map frame.
+- **Grill Red** (`grill-red`): every primary action (Voir la carte, Appeler, Itinéraire, the phone button), menu prices, today's row in the hours table, links inside light info blocks, icons in light info blocks, the 56px bar under section titles, the focus ring on light grounds, the browser theme color. Also the full-width perks band.
+- **Deep Grill Red** (`grill-red-deep`): hover state of red buttons only.
 
 ### Secondary
-- **Gold Leaf** (gold): painted lettering on green (caps, the "Boras" script, directory and plaque titles, footer name), photo-slot line drawings, the default focus ring.
-- **Leaf Highlight** (gold-hi): the top-left highlight in gilded lettering; today's row in the hours vinyl; links and terms on the enamel plaque.
-- **Leaf Shade** (gold-shade): the deep offset shade of gilded lettering and the inner keyline of the glass; the call bar's top rule.
-- **Brass** (brass), **Polished Brass** (brass-hover), **Brass Edge** (brass-dark): push plate, primary buttons, the menu-case frame. Text on brass is **Brass Ink** (ink-on-brass).
-
-### Tertiary
-- **Sign Red** (red): the open/closed sign border and word, menu prices, the 19 € sticker, and the 1px keyline inside gilded lettering.
+- **Mustard** (`mustard`): highlights on dark or red grounds only: the "Formule du midi" label, perk icons in the red band, the focus ring on dark and red grounds, the revoke link in the footer, placeholder line drawings and their "Photo à venir" tags, the text selection color.
 
 ### Neutral
-- **Cream** (cream): awning stripes and valance, the menu card, the sign face, text on green.
-- **Muted Cream** (cream-muted): secondary text on green (directory note, footer).
-- **Gallery Wall** (wall): page background below the shopfront.
-- **Wall Joint** (wall-line): 1px rules between wall sections.
-- **Ink** (ink) and **Soft Ink** (ink-soft): body text and secondary text on cream and wall.
+- **Warm Anthracite** (`anthracite`, same value as `ink`): hero ground, formula card, call-to-reserve block, footer, selected menu tab, the dark outline button's stroke and hover fill; also the main text color.
+- **Raised Anthracite** (`anthracite-raised`): photo-slot ground in the gallery, a step lighter than anthracite.
+- **White** (`white`): top bar, default page ground, info blocks, map card, call bar, unselected tabs, the white hero button.
+- **Warm Paper** (`warm-paper`): alternating section ground (Nos plats, Accès).
+- **Hairline** (`hairline`): 1px borders and row dividers (top bar, menu rows, hours, facts, info blocks, map card, tab outlines, call bar).
+- **Muted Ink** (`muted-ink`): secondary text on light grounds: section intros, dish descriptions, "en salle" placeholder prices, fact values, the wordmark subline.
+- **On-Dark Muted** (`on-dark-muted`): secondary text on anthracite (formula line, call block line, footer body).
+- **On-Red Muted** (`on-red-muted`): secondary text in the red perks band.
+
+### Status
+- **Open Green** (`open-green`) and **Closed Red** (`closed-red`): only the 10px dot in the hero's open/closed chip. Never used for text or surfaces.
 
 ### Named Rules
-**The Shopfront Above, Wall Below Rule.** Green owns the top of the page (awning, glass, door). Below it the field is the gallery wall; green returns only as objects mounted on that wall (plaque, directory, display case, map frame) and as the shadow-green sill and call bar at the threshold, never as a full-width band mid-page.
+**The Red Means Act Rule.** Grill red marks what you can tap or what it costs. It is never used for decoration, body text or large tinted surfaces, with the single exception of the perks band.
 
-**The Gold Leaf Rule.** Gold is lettering painted on green, or the focus ring. Never gold text on cream or on the wall.
+**The Mustard On Dark Rule.** Mustard appears only on anthracite or red grounds. It is never text on white or warm paper.
 
-**The Red Is Ink Rule.** Red marks prices, the open sign and the formula sticker. No red field larger than the sticker.
+**The Alternating Counter Rule.** Content sections alternate white and warm paper. Anthracite is reserved for the hero, the formula card, the reserve-by-phone block and the footer; it is not a section ground.
 
 ## Typography
 
-**Display Font:** Yesteryear (with Brush Script MT, cursive)
-**Painted Caps Font:** Rozha One (with Bodoni 72, Didot, serif)
-**Body Font:** Libre Franklin (with Franklin Gothic Medium, Arial, sans-serif)
+**Display Font:** Barlow Condensed 400/700, self-hosted woff2 (with Arial Narrow, sans-serif)
+**Body Font:** Barlow 400/700, self-hosted woff2 (with Arial, sans-serif)
 
-**Character:** A signwriter's brush script and a high-contrast painted Didone, both used as a painter would use them on glass and boards, against a sturdy American grotesque for anything that has to be read quickly at lunchtime. All three are self-hosted woff2 with latin and latin-ext subsets.
+**Character:** A menu-board pairing: the condensed face shouts the categories and prices in bold uppercase, the regular-width face does the quiet explaining. The same family keeps the two voices related.
 
 ### Hierarchy
-- **Display** (Yesteryear 400, clamp(5.5rem, 27vw, 13rem), 0.95): the name "Boras" on the glass only.
-- **Painted Caps** (Rozha One 400, clamp(1.25rem, 5.5vw, 2.6rem) and a smaller clamp(1.05rem, 4.4vw, 2.1rem) line, uppercase, 0.08em): "Bar ◆ Brasserie" / "Grillades ◆ Sandwichs" on the glass, separated by red lozenges outlined in gold.
-- **Headline** (Rozha One 400, clamp(2.2rem, 7vw, 3.6rem), 1): wall section titles and the directory board title (clamp(2rem, 7vw, 3rem)).
-- **Title Script** (Yesteryear 400, clamp(2.6rem, 9vw, 3.8rem)): titles of signed objects: "La carte", "Bon à savoir" (2rem), the "Appeler" plate label (1.9rem), the sign word "Ouvert" (2.5rem).
-- **Price** (Rozha One 400, 1.25rem, tabular figures, red): menu prices; the sticker price at 2.2rem (2.6rem from 720px). Unknown prices read "en salle" in italic Franklin 500 0.875rem, soft ink.
-- **Body** (Libre Franklin 400, 1.0625rem, 1.6): running text; directory note capped at 46ch. Menu item names Franklin 700 1.0625rem, descriptions 0.9375rem / 1.4.
-- **Label** (Libre Franklin 700, 0.9375rem): valance nav, menu tabs, buttons (1rem).
-- **Sign Small** (Libre Franklin 700, 0.8125rem, uppercase, 0.06em): the line under the sign word; the sticker's top and bottom lines (0.6875rem). Object-native small print only.
+- **Display** (700, clamp(2.9rem, 12vw, 5.6rem), 1.02, uppercase): the hero H1 only, balanced wrapping, with a manual break.
+- **Headline** (700, clamp(2.4rem, 8vw, 3.6rem), 1.02, uppercase): section H2s, always followed by the red title bar.
+- **Title** (700, 1.6rem, uppercase): info-block H3s and the map consent title. The formula label is the same voice at 1.5rem in mustard.
+- **Title Small** (700, 1.3rem, 1.1, 0.02em, uppercase): the bold line of each perk; the footer column titles at 1.2rem.
+- **Price** (700, 1.5rem, 1, tabular figures): menu prices in grill red. **Price Display** (700, 3.2rem) is the 19 € in the formula card.
+- **Wordmark** (700, 2rem, 0.9, 0.02em, uppercase, grill red): "Boras" in the top bar and footer, with a 0.6875rem Barlow 700 uppercase 0.12em subline in muted ink.
+- **Label** (700, 1.0625rem, 1, 0.04em, uppercase): buttons, menu tabs (0.03em) and desktop nav links. Large buttons step to 1.1875rem, small to 1rem.
+- **Body Lead** (400, 1.125rem, max 46ch): the hero lead line.
+- **Body** (400, 1.0625rem, 1.6): everything else; intros capped at 50 to 60ch.
+- **Body Strong** (700, 1.125rem): dish names and the access address.
+- **Body Small** (400, 0.9688rem, 1.45): dish descriptions, perk sublines, consent text, footer.
+- **Legal** (400, 0.8438rem): the footer cookie note.
+
+There is no fixed modular ratio; the steps are set by role.
 
 ### Named Rules
-**The Three Hands Rule.** Script for names and signed objects, painted caps for signage and prices, Franklin for everything read. Never set a sentence in either display face.
+**The Menu Board Rule.** Every heading, price, button and tab label is Barlow Condensed 700 uppercase. Body copy is never uppercase.
 
-**The Signwriter's Shade Rule.** Gilded lettering on glass carries the painter's layered shade: a gold-hi highlight at -1px -1px, a red keyline offset, a deeper gold-shade offset, then a soft drop. It belongs to gold lettering on green and nowhere else; Franklin text and anything on the wall stay unshaded.
+**The Plain Heading Rule.** A heading stands alone: no eyebrow or kicker line above it. Context goes in the intro paragraph beside or below it.
 
 ## Layout
 
-Single column, mobile first, with two breakpoints (720px tablet, 1040px desktop). The side gutter is fluid (clamp(16px, 4vw, 48px)); wall sections pad 56px vertically and are separated by a 1px wall-line rule.
+A single centred container (max 1180px, 16px side gutters) on full-bleed bands. Sections stack vertically with 64px vertical padding (88px from 1040px).
 
-- **Shopfront:** on phones the glass (min-height 300px) and the door stack, with the push plate above the fold. From 720px the front becomes a two-column grid, glass plus a 300px door (330px from 1040px), and at desktop the front fills the viewport below the awning (100vh minus 170px).
-- **Awning:** stripes are 64px tall (104px at desktop), 36px stripe width; the valance wraps the nav with the phone number pushed right.
-- **Menu wall:** menu case capped at 760px; from 1040px it sits beside the enamel plaque (440px max) with a 56px gap, the plaque dropped 40px as if screwed lower on the wall.
-- **Display case:** 2 photo slots across on phones, 3 from 720px, 4:3 each, 10px gaps inside a green frame.
-- **Venir:** directory and map stack; side by side (1fr / 1.3fr) at desktop.
-- **Call bar:** fixed to the bottom on phones and tablets, appears only once the push plate has scrolled out of view; removed at desktop. The footer pads 96px at the bottom so the bar never hides content.
+- **Phone (base):** one column everywhere. The top bar is 64px with the wordmark and a phone-icon-only red button. The perks band stacks its three items. The gallery is two columns (10px gap). Menu tabs scroll horizontally without a scrollbar. The fixed call bar (Appeler 1.4fr + La carte 1fr) slides up once the hero's buttons are scrolled past; the footer reserves 96px bottom padding for it.
+- **720px (tablet):** the phone button shows the number; the hero gets 88/96px padding; the perks band becomes three columns; the gallery three columns (14px gap); info blocks two columns with the call block spanning; the footer three columns (2fr 1.4fr 1fr).
+- **1040px (desktop):** the top bar grows to 76px and shows the nav; the hero fills the viewport minus the bar and perks band, content vertically centred; section heads put the H2 left and the intro right-aligned on the same baseline; menu rows flow in two columns (56px column gap); info blocks are three columns (1.1fr 1.1fr 0.9fr); Accès becomes text left, map right (1fr 1.25fr, 48px gap); the call bar is removed.
 
-Targets are at least 44px (nav links, tabs), buttons 48px.
+Anchor scrolling is smooth with a 76px scroll padding for the sticky bar.
 
 ## Elevation & Depth
 
-Depth is physical, never interface elevation. The shopfront is built from frames (8px green-deep borders) and glass (inset darkness); objects on the gallery wall hang with soft, negatively spread drops; small objects (sign, plate, sticker) cast short, close shadows. A diagonal reflection streak crosses the glass once.
+Flat by default. Surfaces are separated by tone (white, warm paper, anthracite, red) and 1px hairline borders, not by shadows. Depth in the hero comes from the photo itself under a left-to-right darkening scrim (rgba(20,17,15) at 0.88 to 0.25), and from a warm radial ground (anthracite with a #4a2a1f glow) while the photo is missing. Gallery captions sit on a bottom gradient to rgba(20,17,15,0.85).
 
 ### Shadow Vocabulary
-- **Glass depth** (`box-shadow: inset 0 0 0 2px #6e4512, inset 0 0 50px rgba(0,0,0,.55)`): the sign glass, with its leaf-shade keyline.
-- **Door depth** (`box-shadow: inset 0 0 40px rgba(0,0,0,.5)`): the door panel.
-- **Hung on the wall** (`box-shadow: 0 14px 30px -12px rgba(21,32,27,.55)`): the menu case; the plaque uses `0 10px 22px -12px rgba(21,32,27,.6)`.
-- **Small object** (`box-shadow: 0 6px 14px rgba(0,0,0,.4)`): the hanging sign; the sticker uses `0 6px 12px rgba(0,0,0,.3)`, the push plate `0 4px 10px rgba(0,0,0,.35)`.
-- **Valance drop** (`filter: drop-shadow(0 4px 3px rgba(0,0,0,.3))`): under the scalloped edge.
+- **Call bar lift** (`box-shadow: 0 -6px 18px rgba(31,28,26,.08)`): the only shadow in the system, separating the fixed mobile call bar from content scrolling under it.
 
 ### Named Rules
-**The Hung Object Rule.** Things on the front are recessed (inset shadow); things on the wall hang (soft negative-spread drop). Nothing floats without a reason a real shop would give it.
+**The Flat Counter Rule.** Cards and blocks are flat with a hairline border or a solid tone. A shadow is used only for an element fixed above scrolling content.
 
 ## Shapes
 
-Mostly square-cut joinery: frames, boards and cases at 3–4px radius (case 3px, plate 4px). Softer corners belong to specific objects: the hanging sign (6px), the enamel plaque (14px, with a cream inner keyline and two screw heads), the round sticker (50%, rotated 10deg). The awning ends in alternating green and cream scallops (18px deep, on a 72px repeat). Menu rows divide with dashed green rules; the photo-slot placeholder sits in a dashed gold outline.
+Two corner values. Buttons, the formula card, info blocks, gallery photo slots and the map card use an 8px radius. Menu tabs and the open/closed status chip are full pills (999px). Bands (top bar, hero, perks, sections, footer) run full-bleed with square edges. The recurring mark is the 56 × 4px grill-red bar under every section title. Photo slots are 4:3 and clip their image.
 
 ## Components
 
 ### Buttons
-Brass hardware and painted outlines; tactile, never glossy.
-- **Shape:** gently squared (4px), min-height 48px, padding 12px 22px, Franklin 700 1rem.
-- **Brass (primary):** brass fill, brass-edge 1px border, brass-ink text. Hover goes to polished brass. Used for the primary action in any group (Itinéraire, Appeler in the call bar).
-- **Line:** 2px bottle-green stroke on the wall; hover fills green with cream text. On green surfaces the stroke and text turn cream at 70% and hover adds a 12% cream wash.
-- **Focus:** 3px gold outline, 3px offset; green outline on cream and wall surfaces.
-- **Transitions:** background, color and shadow at 0.2s ease-out.
+Big, bold, unmistakable: condensed uppercase labels on solid fills.
+- **Shape:** gently rounded (8px), 2px border (transparent on filled variants), icon and label 10px apart.
+- **Primary (red):** grill red with white label, 48px minimum height, 12px 22px padding. Used for every main action.
+- **Large / Small:** 54px with 14px 28px padding (hero actions, reserve block); 44px with 10px 16px (top-bar phone).
+- **White:** white fill, anthracite label, only on the dark hero. Hover warms to #f1ece5.
+- **Dark outline:** transparent with a 2px anthracite stroke, the secondary action on light grounds (Appeler in Accès, La carte in the call bar). Hover fills anthracite with a white label.
+- **Hover / Focus / Active:** colour transitions at 0.18s ease-out; pressing nudges the button down 1px (0.12s). Focus is a 3px outline offset 3px, grill red on light grounds and mustard on dark or red grounds.
+- **Text link button:** underlined inline control at 44px height (the footer's consent revoke), mustard on the footer.
 
-### Navigation (the valance)
-The nav is painted on the awning's cream valance: Franklin 700, bottle-green, no underline until hover, 44px targets, phone number pushed to the right edge. Below it, the alternating scalloped edge.
+### Chips
+- **Status chip:** a translucent white pill (12% white) on the hero, 700 weight 0.9375rem text, with a 10px open-green or closed-red dot. Text is live (Paris time): "Ouvert maintenant · jusqu'à 20h30" or "Fermé · ouvre à 8h30".
 
-### Hanging Sign (signature)
-A 210 x 92px cream board with a 3px red border on a wire hook, hung at the top of the door. Front: script "Ouvert" in red with the closing time in sign-small; when closed the border and word turn ink and read "Fermé". It reflects the real Paris-time state, swings once on load (2.4s, decaying from 9deg) and flips on tap (rotateY, 0.55s cubic-bezier(.16,1,.3,1)) to show the day's hours in painted caps. It is a toggle button (`aria-pressed`).
+### Menu tabs
+- **Style:** pills, 44px high, 2px hairline border on white, condensed uppercase label. Hover darkens the border to anthracite.
+- **Selected:** solid anthracite with white label.
+- **Behaviour:** a real tablist (arrow keys, Home, End); horizontally scrollable on phones, the selected tab scrolls into view.
 
-### Push Plate (primary call)
-A brass door plate with an engraved double keyline (inset 4px brass then 1px brass edge), phone icon at 28px, script "Appeler" over the number in Franklin 800 tabular. Max 300px wide; hover polishes, active presses down 1px.
+### Menu rows
+Dish name (body strong) left, price (grill red, condensed, tabular) right on the same baseline, description in muted body small below, 16px vertical padding, hairline divider. An unknown price reads "en salle" in muted italic body, never a number.
 
-### Hours Vinyl
-The week's hours set as door vinyl: Franklin 500 0.9375rem, tabular figures, cream text on dark glass, faint 1px rules; today's row in leaf highlight at 800.
+### Formula card
+An anthracite 8px card above the menu tabs: mustard "Formule du midi" label and on-dark-muted line on the left, the 19 € price display on the right spanning both lines.
 
-### Menu Case and Tabs
-A brass frame (14px padding, 3px radius, hung shadow) holding a cream card with an inner keyline. The card title is script, underlined by a 2px green rule. Category tabs are outlined green (1.5px, 3px radius, 44px tall), selected tab filled green with cream text; they scroll horizontally on phones and wrap from 720px. Rows are a two-column grid, name left and red painted price right, description below, dashed rules between. A green band states the lunch formula inside the relevant panel.
+### Perks band
+Full-bleed grill red under the hero: three items, each a 34px mustard line icon, a title-small bold line and an on-red-muted subline. Stacked on phone, three columns from 720px.
 
-### Formula Sticker
-A red disc (112px, 128px from 720px) stuck at an angle (10deg) over the case's top-right corner, with a cream inner ring: small caps line, painted-caps price, small caps line.
+### Cards / Containers
+- **Info block:** white, 1px hairline border, 8px radius, 24px 22px padding, H3 title with a 24px grill-red icon. Holds the hours table (today's row in bold red with " · aujourd'hui") or a facts list (112px term column, hairline rows).
+- **Reserve block:** the info-block shape in anthracite, mustard icon, on-dark-muted text and a full-width large red phone button.
+- **Map consent card:** white with a hairline border and 8px radius, 360px minimum height. Shows a red pin, a title, the plain Google cookie notice, a red "Accepter et afficher le plan" button, a "retenir mon choix" checkbox (20px, red accent) and an itinerary link. The iframe replaces the card only after consent.
 
-### Enamel Plaque
-A green enamel plate (14px radius) with a cream inner keyline and two grey screw heads, script title in gold, and a definition list of practical facts: terms in leaf highlight Franklin 800, 110px term column, faint cream rules.
+### Photo slots
+- **Hero slot:** full-bleed image under the scrim; until the photo exists, a large mustard line drawing (28% opacity) sits bottom-right with a "Photo à venir" tag.
+- **Gallery slot:** 4:3, 8px radius, raised anthracite ground with a centred mustard line drawing, an uppercase caption on a dark gradient at the bottom. The drawing and tag hide as soon as the image loads.
 
-### Display Case (photo slots)
-A green-framed case of 4:3 slots on dark glass. Until a photo exists, each slot shows a gold line drawing of the dish (84px, 1.4 stroke) in a dashed gold outline with the tag "Photo à venir"; once the photo loads the drawing hides and a green gradient caption sits along the bottom.
+### Navigation
+- **Top bar:** sticky white bar with a hairline bottom border. Wordmark left; from 1040px, four condensed uppercase links with a 3px bottom border that turns grill red on hover and on the section in view; the red phone button on the right.
+- **Mobile call bar:** fixed white bar with Appeler (red) and La carte (dark outline), honouring the safe-area inset, sliding in with a 0.3s cubic-bezier(.16,1,.3,1) transform.
 
-### Directory Board
-A bottle-green board (4px radius, 28px 22px padding) with a painted-caps gold title, the address in Franklin 700 1.125rem, a muted-cream note and the action pair (brass Itinéraire, light line Appeler). Beside it the map sits in an 8px green frame.
-
-### Call Bar
-Mobile only: a shadow-green bar with a leaf-shade top rule holding the brass Appeler button and a light line "La carte" button (1.4fr / 1fr), respecting the safe-area inset. Slides up (0.35s) once the push plate leaves the viewport.
+### Footer
+Anthracite, on-dark-muted body small text, white wordmark, white condensed column titles, white bold links. A hairline-light rule (14% white) above a legal line stating that only the consented Google map sets cookies.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** build every new container as a named shop object (case, board, plaque, vinyl, sticker) in the existing materials: green paint, glass, brass, enamel, cream card.
-- **Do** keep the primary action in brass and the phone number one tap away on every viewport.
-- **Do** set prices in red painted caps with tabular figures, and write "en salle" in italic soft-ink Franklin when a price is unknown.
-- **Do** keep gold leaf for lettering on green, with the signwriter's layered shade on the glass.
-- **Do** keep interactive targets at 44px minimum and remove the swing and all transitions under `prefers-reduced-motion`.
-- **Do** use the 720px and 1040px breakpoints and the fluid gutter (clamp(16px, 4vw, 48px)).
+- **Do** put every primary action in a grill-red button with a condensed uppercase label and at least 48px height (44px minimum for any target).
+- **Do** show prices in grill red, Barlow Condensed 700, tabular figures, right-aligned against the dish name.
+- **Do** close every section H2 with the 56 × 4px grill-red bar.
+- **Do** alternate white and warm-paper section grounds and keep anthracite for the hero, formula card, reserve block and footer.
+- **Do** switch the focus ring to mustard on anthracite and red grounds.
+- **Do** give every image a drawn placeholder ground so the layout is complete before photos arrive.
+- **Do** respect reduced motion: smooth scroll and all transitions turn off.
 
 ### Don't:
-- **Don't** replace the shopfront with a full-bleed food photo hero over a grid of cards.
-- **Don't** add a second entrance animation, scroll reveal or looping motion; the sign's single swing is the system's only animation.
-- **Don't** put gold text on cream or on the gallery wall.
-- **Don't** set a sentence in Yesteryear or Rozha One.
-- **Don't** paint the gallery wall green full-width; green below the shopfront appears only as mounted objects.
-- **Don't** introduce colours outside the token set.
+- **Don't** use mustard as text on white or warm paper, or as a surface colour.
+- **Don't** use red for decoration or long text; it means action or price.
+- **Don't** add shadows to cards or blocks; only the fixed call bar has one.
+- **Don't** put an eyebrow or kicker line above a heading.
+- **Don't** reintroduce the rejected looks: an all-black page with gold ornaments, white tile with pink blocks, or the painted green shopfront.
+- **Don't** load third-party embeds (Google Maps) before the visitor accepts in the consent card.
+- **Don't** print a price that is not verified; show "en salle" in muted italic instead.

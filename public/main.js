@@ -33,7 +33,7 @@ const MENU = [
 
 /* Déposez les photos dans public/photos/ avec ces noms de fichier.
    Tant qu'un fichier manque, le dessin doré s'affiche à sa place.
-   En plus : photos/vitrine-salle.jpg = la salle vue à travers la vitrine (fond de l'enseigne, géré dans styles.css). */
+   En plus : photos/hero.jpg = la grande photo du bandeau en haut de page (gérée dans index.html). */
 const PHOTOS = [
   { file: "plat-piece-de-boeuf.jpg", label: "Pièce de bœuf, frites maison", draw: "d-steak" },
   { file: "plat-poulet-poivrons.jpg", label: "Poulet sauté aux poivrons", draw: "d-chicken" },
@@ -100,22 +100,26 @@ function parisNow() {
   const get = (t) => parts.find((p) => p.type === t)?.value;
   return { day: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday")), mins: +get("hour") * 60 + +get("minute") };
 }
-const sign = document.getElementById("hang-sign");
-function updateSign() {
+const status = document.getElementById("status");
+function updateStatus() {
   const { day, mins } = parisNow();
   const [open, close] = HOURS[day];
   const isOpen = mins >= open && mins < close;
   document.querySelectorAll("#hours tr").forEach((tr) => tr.classList.toggle("today", +tr.dataset.day === day));
-  document.getElementById("sign-word").textContent = isOpen ? "Ouvert" : "Fermé";
-  document.getElementById("sign-small").textContent = isOpen
-    ? `jusqu'à ${hm(close)}`
-    : mins < open ? `on ouvre à ${hm(open)}` : `demain dès ${hm(HOURS[(day + 1) % 7][0])}`;
-  document.getElementById("sign-hours").textContent = `${hm(open)} – ${hm(close)}`;
-  sign.classList.toggle("is-closed", !isOpen);
+  document.getElementById("status-text").textContent = isOpen
+    ? `Ouvert maintenant · jusqu'à ${hm(close)}`
+    : mins < open ? `Fermé · ouvre à ${hm(open)}` : `Fermé · ouvre demain à ${hm(HOURS[(day + 1) % 7][0])}`;
+  status.classList.toggle("closed", !isOpen);
 }
-updateSign();
-setInterval(updateSign, 60000);
-sign.addEventListener("click", () => sign.setAttribute("aria-pressed", sign.getAttribute("aria-pressed") !== "true"));
+updateStatus();
+setInterval(updateStatus, 60000);
+
+/* --- Lien du menu actif pendant le défilement --- */
+const navLinks = [...document.querySelectorAll(".nav a")];
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach((e) => { if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle("active", a.hash === "#" + e.target.id)); });
+}, { rootMargin: "-40% 0px -55% 0px" });
+navLinks.forEach((a) => { const s = document.querySelector(a.hash); if (s) spy.observe(s); });
 
 /* --- Plan Google Maps : chargé seulement après accord du visiteur --- */
 const CONSENT_KEY = "boras-consent-google-maps";
@@ -142,8 +146,7 @@ revokeBtn.addEventListener("click", () => {
 });
 if (stored()) { revokeBtn.hidden = false; loadMap(); }
 
-/* --- Barre d'appel : apparaît une fois la porte dépassée --- */
+/* --- Barre d'appel mobile : apparaît une fois les boutons du bandeau dépassés --- */
 const bar = document.querySelector(".call-bar");
-const plate = document.querySelector(".push-plate");
 new IntersectionObserver(([e]) => bar.classList.toggle("visible", !e.isIntersecting && e.boundingClientRect.top < 0))
-  .observe(plate);
+  .observe(document.querySelector(".hero-actions"));

@@ -1,7 +1,7 @@
 Déposez ici les photos du restaurant (JPG, environ 1200 px de large).
 Tant qu'un fichier manque, le site affiche un dessin doré à sa place.
 
-vitrine-salle.jpg           Photo de la salle, vue à travers la vitrine (fond de l'enseigne)
+hero.jpg                    Grande photo du bandeau en haut (salle ou plat phare, format paysage, 1920 px de large)
 plat-piece-de-boeuf.jpg     Pièce de bœuf, frites maison
 plat-poulet-poivrons.jpg    Poulet sauté aux poivrons
 plat-burger.jpg             Burger maison

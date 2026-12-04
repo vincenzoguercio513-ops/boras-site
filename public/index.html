@@ -3,15 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boras, bar brasserie à Brie-Comte-Robert</title>
-  <meta name="description" content="Boras, bar brasserie dans la galerie de l'Hyper U de Brie-Comte-Robert. Grillades, burgers, salades, frites maison. Formule du midi à 19 €. Ouvert tous les jours dès 8h30.">
-  <meta name="theme-color" content="#0e3a2c">
+  <title>Boras, bar brasserie à Brie-Comte-Robert | Grillades, burgers, salades</title>
+  <meta name="description" content="Boras, bar brasserie dans la galerie de l'Hyper U de Brie-Comte-Robert. Grillades, burgers, salades et frites maison. Formule du midi à 19 €. Ouvert 7j/7 dès 8h30.">
+  <meta name="theme-color" content="#b3261e">
   <meta property="og:title" content="Boras, bar brasserie à Brie-Comte-Robert">
-  <meta property="og:description" content="Grillades, salades, frites maison. Formule du midi à 19 €.">
+  <meta property="og:description" content="Grillades, burgers, salades et frites maison. Formule du midi à 19 €.">
   <meta property="og:type" content="restaurant">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/yesteryear-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/rozha-one-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -39,7 +38,6 @@
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <symbol id="lozenge" viewBox="0 0 20 20"><path d="M10 1 19 10 10 19 1 10Z"/></symbol>
       <symbol id="d-salad" viewBox="0 0 64 64"><path d="M6 32h52c0 13-11.6 22-26 22S6 45 6 32Z"/><path d="M18 54h28"/><path d="M14 32c0-6 5-10 10-9 1-6 8-9 13-6 4-4 12-2 13 4 4 1 6 6 4 11"/><circle cx="24" cy="27" r="3"/><circle cx="41" cy="26" r="2.5"/></symbol>
       <symbol id="d-steak" viewBox="0 0 64 64"><ellipse cx="32" cy="38" rx="27" ry="15"/><path d="M14 36c0-9 7-15 17-15 6 0 9 3 14 3 6 0 9 4 9 9 0 6-6 10-14 10-4 0-6-2-10-2-9 0-16-1-16-5Z"/><path d="M22 31l14 8M28 27l14 8M34 25l12 7"/></symbol>
       <symbol id="d-burger" viewBox="0 0 64 64"><path d="M10 28c0-10 10-17 22-17s22 7 22 17Z"/><path d="M8 34h48"/><path d="M10 34c3 3 6-1 9 2s6-1 9 2 6-1 9 2 6-1 9 2 6-3 8-6"/><rect x="9" y="41" width="46" height="6" rx="3"/><path d="M11 47v1c0 3 3 5 6 5h30c3 0 6-2 6-5v-1"/></symbol>
@@ -47,142 +45,182 @@
       <symbol id="d-creme" viewBox="0 0 64 64"><path d="M8 34h48l-4 12c-1 4-5 6-9 6H21c-4 0-8-2-9-6Z"/><ellipse cx="32" cy="34" rx="24" ry="6"/><path d="M18 33l6-2 5 2 6-2 5 2 6-2"/></symbol>
       <symbol id="d-choco" viewBox="0 0 64 64"><path d="M14 24h32v16c0 8-7 14-16 14s-16-6-16-14Z"/><path d="M46 28h4c4 0 6 3 6 6s-2 6-6 6h-5"/><path d="M10 56h40"/><path d="M24 8c-3 3 3 6 0 10M32 6c-3 3 3 7 0 12M40 8c-3 3 3 6 0 10"/></symbol>
       <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></symbol>
+      <symbol id="i-fries" viewBox="0 0 24 24"><path d="M6 10h12l-2 11H8Z"/><path d="M8 10 7 4l2-.5L10 10M12 10V3h2v7M15 10l1-6 2 .5-1 5.5"/></symbol>
+      <symbol id="i-plate" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><circle cx="12" cy="13" r="4"/><path d="M2 3v6M4 3v6M3 9v12M21 3c-2 1-2 5-2 7h2v11"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
     </defs>
   </svg>
 
   <a class="skip" href="#carte">Aller à la carte</a>
 
-  <!-- Le store -->
-  <header class="awning">
-    <div class="awning-stripes" aria-hidden="true"></div>
-    <nav class="valance" aria-label="Navigation principale">
-      <a href="#carte">La carte</a>
-      <a href="#assiette">Les plats</a>
-      <a href="#venir">Venir</a>
-      <a class="valance-tel" href="tel:+33954628631">09 54 62 86 31</a>
-    </nav>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="logo" href="#top" aria-label="Boras, retour en haut">
+        <span class="logo-word">Boras</span>
+        <span class="logo-sub">Bar · Brasserie · Grillades</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#carte">La carte</a>
+        <a href="#plats">Nos plats</a>
+        <a href="#infos">Infos pratiques</a>
+        <a href="#acces">Accès</a>
+      </nav>
+      <a class="btn btn-red btn-sm topbar-call" href="tel:+33954628631" aria-label="Appeler Boras au 09 54 62 86 31"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>09 54 62 86 31</span></a>
+    </div>
   </header>
 
-  <main>
-    <!-- La devanture -->
-    <section class="front" aria-labelledby="nom">
-      <div class="glass">
-        <div class="glass-paint">
-          <p class="caps caps-top">Bar <svg class="loz"><use href="#lozenge"/></svg> Brasserie</p>
-          <h1 id="nom" class="name">Boras</h1>
-          <p class="caps caps-bottom">Grillades <svg class="loz"><use href="#lozenge"/></svg> Sandwichs</p>
-          <p class="glass-note">Cuisine maison, frites maison.<br>Galerie de l'Hyper U, Brie-Comte-Robert.</p>
+  <main id="top">
+    <!-- Bandeau photo -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" id="hero-media" aria-hidden="true">
+        <img src="photos/hero.jpg" alt="" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()">
+        <svg class="hero-draw"><use href="#d-steak"/></svg>
+        <span class="slot-tag hero-tag">Photo à venir : hero.jpg</span>
+      </div>
+      <div class="container hero-content">
+        <p class="status" id="status"><span class="status-dot" aria-hidden="true"></span><span id="status-text">Ouvert 7j/7 dès 8h30</span></p>
+        <h1 id="hero-title">Grillades, burgers<br>et salades maison</h1>
+        <p class="hero-lead">Bar brasserie dans la galerie de l'Hyper U de Brie-Comte-Robert. Frites maison, accueil familial, du café du matin au dîner.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red btn-lg" href="#carte">Voir la carte</a>
+          <a class="btn btn-white btn-lg" href="tel:+33954628631"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
         </div>
       </div>
     </section>
 
-    <div class="shop">
-    <!-- La porte : suit le défilement sur ordinateur -->
-    <aside class="door-col" aria-label="Horaires et appel">
-      <div class="door">
-        <div class="sign-hook" aria-hidden="true"></div>
-        <button class="hang-sign" id="hang-sign" type="button" aria-pressed="false" aria-describedby="sign-help">
-          <span class="sign-face sign-front"><span class="sign-word" id="sign-word">Ouvert</span><span class="sign-small" id="sign-small">jusqu'à 20h30</span></span>
-          <span class="sign-face sign-back"><span class="sign-small">Aujourd'hui</span><span class="sign-hours" id="sign-hours">8h30 – 20h30</span></span>
-        </button>
-        <span class="sr-only" id="sign-help">Touchez la pancarte pour voir les horaires du jour.</span>
+    <!-- Les trois raisons de venir -->
+    <section class="perks" aria-label="En bref">
+      <ul class="container perks-list">
+        <li><svg class="perk-ico" aria-hidden="true"><use href="#i-plate"/></svg><span><strong>Formule midi 19 €</strong>Entrée, plat et dessert</span></li>
+        <li><svg class="perk-ico" aria-hidden="true"><use href="#i-fries"/></svg><span><strong>Frites maison</strong>Avec les grillades et les burgers</span></li>
+        <li><svg class="perk-ico" aria-hidden="true"><use href="#i-star"/></svg><span><strong>4,9 sur 5 sur Google</strong><a href="https://www.google.com/maps/place/?q=place_id:0x47e60986a277ae71:0x68c1c8b36e998b9d" target="_blank" rel="noopener">25 avis clients</a></span></li>
+      </ul>
+    </section>
 
-        <a class="push-plate" href="tel:+33954628631">
-          <svg class="plate-ico" aria-hidden="true"><use href="#i-phone"/></svg>
-          <span class="plate-label">Appeler</span>
-          <span class="plate-num">09 54 62 86 31</span>
-        </a>
-
-        <table class="vinyl" id="hours" aria-label="Horaires d'ouverture">
-          <tbody>
-            <tr data-day="1"><th scope="row">Lundi</th><td>8h30 – 20h30</td></tr>
-            <tr data-day="2"><th scope="row">Mardi</th><td>8h30 – 20h30</td></tr>
-            <tr data-day="3"><th scope="row">Mercredi</th><td>8h30 – 20h30</td></tr>
-            <tr data-day="4"><th scope="row">Jeudi</th><td>8h30 – 20h30</td></tr>
-            <tr data-day="5"><th scope="row">Vendredi</th><td>8h30 – 20h30</td></tr>
-            <tr data-day="6"><th scope="row">Samedi</th><td>8h30 – 20h30</td></tr>
-            <tr data-day="0"><th scope="row">Dimanche</th><td>8h30 – 17h</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </aside>
-
-    <div class="shop-main">
-    <!-- Le porte-menu -->
-    <section class="wall wall-menu" id="carte" aria-labelledby="carte-title">
-      <div class="menu-case">
-        <div class="menu-card">
-          <header class="menu-head">
-            <h2 id="carte-title">La carte</h2>
-            <p class="menu-sub">Les prix connus sont affichés. Pour le reste, demandez en salle.</p>
-          </header>
-          <div class="menu-tabs" role="tablist" aria-label="Rubriques de la carte" id="menu-tabs"></div>
-          <div id="menu-panels"></div>
+    <!-- La carte -->
+    <section class="section" id="carte" aria-labelledby="carte-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="carte-title">La carte</h2>
+          <p>Les prix connus sont affichés. Pour les autres plats, demandez en salle.</p>
         </div>
-        <p class="sticker" aria-label="Formule du midi : entrée, plat et dessert pour 19 euros">
-          <span class="sticker-top">Le midi</span>
-          <span class="sticker-price">19&nbsp;€</span>
-          <span class="sticker-bottom">entrée · plat · dessert</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- Dans l'assiette : emplacements photos -->
-    <section class="wall wall-plates" id="assiette" aria-labelledby="assiette-title">
-      <h2 id="assiette-title" class="wall-title">Dans l'assiette</h2>
-      <div class="display-case" id="plates"></div>
-    </section>
-
-    <!-- Bon à savoir : avis, parking, accès -->
-    <section class="wall wall-info" aria-label="Bon à savoir">
-      <aside class="enamel" aria-labelledby="bon-a-savoir">
-        <h3 id="bon-a-savoir">Bon à savoir</h3>
-        <dl>
-          <div><dt>Avis Google</dt><dd>4,9 sur 5, <a href="https://www.google.com/maps/place/?q=place_id:0x47e60986a277ae71:0x68c1c8b36e998b9d" target="_blank" rel="noopener">25 avis</a></dd></div>
-          <div><dt>Parking</dt><dd>Gratuit, celui de l'Hyper U</dd></div>
-          <div><dt>Accès</dt><dd>Entrée accessible en fauteuil roulant</dd></div>
-          <div><dt>Terrasse</dt><dd>Petite, côté parking</dd></div>
-          <div><dt>Goûter</dt><dd>Chocolat chaud et desserts</dd></div>
-        </dl>
-      </aside>
-    </section>
-
-    <!-- Venir -->
-    <section class="wall wall-come" id="venir" aria-labelledby="venir-title">
-      <div class="directory">
-        <h2 id="venir-title">Venir chez Boras</h2>
-        <p class="directory-where">Galerie du centre commercial Hyper U<br>12 rue Gustave Eiffel, 77170 Brie-Comte-Robert</p>
-        <p class="directory-note">Le parking de l'Hyper U est gratuit. Boras est dans la galerie, avec une petite terrasse côté parking.</p>
-        <div class="directory-actions">
-          <a class="btn btn-brass" href="https://www.google.com/maps/dir/?api=1&destination=Boras%2C+12+Rue+Gustave+Eiffel%2C+77170+Brie-Comte-Robert" target="_blank" rel="noopener">Itinéraire</a>
-          <a class="btn btn-line" href="tel:+33954628631">Appeler le 09 54 62 86 31</a>
+        <div class="formule">
+          <p class="formule-label">Formule du midi</p>
+          <p class="formule-text">Entrée + plat + dessert</p>
+          <p class="formule-price">19 €</p>
         </div>
+        <div class="menu-tabs" role="tablist" aria-label="Rubriques de la carte" id="menu-tabs"></div>
+        <div id="menu-panels"></div>
       </div>
-      <div class="map" id="map">
-        <!-- Rien n'est chargé depuis Google tant que le visiteur n'a pas accepté -->
-        <div class="map-consent" id="map-consent">
-          <p class="map-consent-title">Plan Google Maps</p>
-          <p>Pour afficher le plan, ce site doit charger Google Maps. Google dépose alors des cookies et reçoit votre adresse IP.
-            <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Politique de confidentialité de Google</a></p>
-          <button class="btn btn-brass" type="button" id="map-accept">Accepter et afficher le plan</button>
-          <label class="map-remember"><input type="checkbox" id="map-remember"> Retenir mon choix sur cet appareil</label>
-          <p class="map-alt">Sans accepter : <a href="https://www.google.com/maps/dir/?api=1&destination=Boras%2C+12+Rue+Gustave+Eiffel%2C+77170+Brie-Comte-Robert" target="_blank" rel="noopener">ouvrir l'itinéraire dans un nouvel onglet</a>.</p>
+    </section>
+
+    <!-- Nos plats : emplacements photos -->
+    <section class="section section-alt" id="plats" aria-labelledby="plats-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="plats-title">Nos plats</h2>
+          <p>Cuisinés sur place, servis généreusement.</p>
+        </div>
+        <div class="gallery" id="plates"></div>
+      </div>
+    </section>
+
+    <!-- Infos pratiques -->
+    <section class="section" id="infos" aria-labelledby="infos-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="infos-title">Infos pratiques</h2>
+        </div>
+        <div class="infos-grid">
+          <div class="info-block">
+            <h3><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Horaires</h3>
+            <table class="hours" id="hours">
+              <caption class="sr-only">Horaires d'ouverture</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Lundi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="2"><th scope="row">Mardi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="3"><th scope="row">Mercredi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="4"><th scope="row">Jeudi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="5"><th scope="row">Vendredi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="6"><th scope="row">Samedi</th><td>8h30 – 20h30</td></tr>
+                <tr data-day="0"><th scope="row">Dimanche</th><td>8h30 – 17h00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="info-block">
+            <h3><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>Bon à savoir</h3>
+            <dl class="facts">
+              <div><dt>Avis Google</dt><dd>4,9 sur 5, <a href="https://www.google.com/maps/place/?q=place_id:0x47e60986a277ae71:0x68c1c8b36e998b9d" target="_blank" rel="noopener">25 avis</a></dd></div>
+              <div><dt>Parking</dt><dd>Gratuit, celui de l'Hyper U</dd></div>
+              <div><dt>Accès</dt><dd>Entrée accessible en fauteuil roulant</dd></div>
+              <div><dt>Terrasse</dt><dd>Petite, côté parking</dd></div>
+              <div><dt>Goûter</dt><dd>Chocolat chaud et desserts</dd></div>
+            </dl>
+          </div>
+          <div class="info-block info-call">
+            <h3><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Réserver</h3>
+            <p>Pour réserver une table, appelez-nous.</p>
+            <a class="btn btn-red btn-lg btn-block" href="tel:+33954628631">09 54 62 86 31</a>
+          </div>
         </div>
       </div>
     </section>
-    </div>
-    </div>
+
+    <!-- Accès -->
+    <section class="section section-alt" id="acces" aria-labelledby="acces-title">
+      <div class="container acces-grid">
+        <div class="acces-text">
+          <h2 id="acces-title">Accès</h2>
+          <p class="acces-address"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Galerie du centre commercial Hyper U<br>12 rue Gustave Eiffel, 77170 Brie-Comte-Robert</span></p>
+          <p>Le parking de l'Hyper U est gratuit. Boras est dans la galerie, avec une petite terrasse côté parking.</p>
+          <div class="acces-actions">
+            <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&destination=Boras%2C+12+Rue+Gustave+Eiffel%2C+77170+Brie-Comte-Robert" target="_blank" rel="noopener">Itinéraire</a>
+            <a class="btn btn-dark-line" href="tel:+33954628631">Appeler</a>
+          </div>
+        </div>
+        <div class="map" id="map">
+          <!-- Rien n'est chargé depuis Google tant que le visiteur n'a pas accepté -->
+          <div class="map-consent" id="map-consent">
+            <svg class="map-consent-ico" aria-hidden="true"><use href="#i-pin"/></svg>
+            <p class="map-consent-title">Afficher le plan Google Maps ?</p>
+            <p>Pour afficher le plan, ce site doit charger Google Maps. Google dépose alors des cookies et reçoit votre adresse IP.
+              <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Politique de confidentialité de Google</a></p>
+            <button class="btn btn-red" type="button" id="map-accept">Accepter et afficher le plan</button>
+            <label class="map-remember"><input type="checkbox" id="map-remember"> Retenir mon choix sur cet appareil</label>
+            <p class="map-alt">Sans accepter : <a href="https://www.google.com/maps/dir/?api=1&destination=Boras%2C+12+Rue+Gustave+Eiffel%2C+77170+Brie-Comte-Robert" target="_blank" rel="noopener">ouvrir l'itinéraire dans un nouvel onglet</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="sill">
-    <p><span class="sill-name">Boras</span> Bar brasserie, grillades et sandwichs. Galerie Hyper U, Brie-Comte-Robert.</p>
-    <p class="sill-cookies">Ce site n'utilise aucun cookie. Seul le plan Google Maps en dépose, et seulement si vous l'acceptez.
-      <button class="link-btn" type="button" id="map-revoke" hidden>Retirer mon accord pour Google Maps</button></p>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo-word footer-logo">Boras</p>
+        <p>Bar brasserie, grillades et sandwichs.<br>Galerie Hyper U, 12 rue Gustave Eiffel,<br>77170 Brie-Comte-Robert</p>
+      </div>
+      <div>
+        <p class="footer-title">Horaires</p>
+        <p>Lundi au samedi : 8h30 – 20h30<br>Dimanche : 8h30 – 17h00</p>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <p><a href="tel:+33954628631">09 54 62 86 31</a></p>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p>Ce site n'utilise aucun cookie. Seul le plan Google Maps en dépose, et seulement si vous l'acceptez.
+        <button class="link-btn" type="button" id="map-revoke" hidden>Retirer mon accord pour Google Maps</button></p>
+    </div>
   </footer>
 
   <div class="call-bar">
-    <a class="btn btn-brass" href="tel:+33954628631"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
-    <a class="btn btn-line-light" href="#carte">La carte</a>
+    <a class="btn btn-red" href="tel:+33954628631"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+    <a class="btn btn-dark-line" href="#carte">La carte</a>
   </div>
 
   <script src="main.js" defer></script>
