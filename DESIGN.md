@@ -214,7 +214,7 @@ A warm commercial palette: one decisive red, one warm near-black, two light grou
 - **Deep Grill Red** (`grill-red-deep`): hover state of red buttons only.
 
 ### Secondary
-- **Mustard** (`mustard`): highlights on dark or red grounds only: the "Formule du midi" label, perk icons in the red band, the focus ring on dark and red grounds, the revoke link in the footer, placeholder line drawings and their "Photo à venir" tags, the text selection color.
+- **Mustard** (`mustard`): highlights on dark or red grounds only: the "Formule du midi" label and its 19 € price, perk icons in the red band, the focus ring on dark and red grounds, the revoke link in the footer, placeholder line drawings and their "Photo à venir" tags, the text selection color.
 
 ### Neutral
 - **Warm Anthracite** (`anthracite`, same value as `ink`): hero ground, formula card, call-to-reserve block, footer, selected menu tab, the dark outline button's stroke and hover fill; also the main text color.
@@ -248,7 +248,7 @@ A warm commercial palette: one decisive red, one warm near-black, two light grou
 - **Headline** (700, clamp(2.4rem, 8vw, 3.6rem), 1.02, uppercase): section H2s, always followed by the red title bar.
 - **Title** (700, 1.6rem, uppercase): info-block H3s and the map consent title. The formula label is the same voice at 1.5rem in mustard.
 - **Title Small** (700, 1.3rem, 1.1, 0.02em, uppercase): the bold line of each perk; the footer column titles at 1.2rem.
-- **Price** (700, 1.5rem, 1, tabular figures): menu prices in grill red. **Price Display** (700, 3.2rem) is the 19 € in the formula card.
+- **Price** (700, 1.5rem, 1, tabular figures): menu prices in grill red. **Price Display** (700, 3.2rem, mustard) is the 19 € in the formula card.
 - **Wordmark** (700, 2rem, 0.9, 0.02em, uppercase, grill red): "Boras" in the top bar and footer, with a 0.6875rem Barlow 700 uppercase 0.12em subline in muted ink.
 - **Label** (700, 1.0625rem, 1, 0.04em, uppercase): buttons, menu tabs (0.03em) and desktop nav links. Large buttons step to 1.1875rem, small to 1rem.
 - **Body Lead** (400, 1.125rem, max 46ch): the hero lead line.
@@ -262,7 +262,7 @@ There is no fixed modular ratio; the steps are set by role.
 ### Named Rules
 **The Menu Board Rule.** Every heading, price, button and tab label is Barlow Condensed 700 uppercase. Body copy is never uppercase.
 
-**The Plain Heading Rule.** A heading stands alone: no eyebrow or kicker line above it. Context goes in the intro paragraph beside or below it.
+**The Plain Heading Rule.** A heading stands alone: no eyebrow or kicker line above it. Context goes in the intro paragraph below it.
 
 ## Layout
 
@@ -270,7 +270,7 @@ A single centred container (max 1180px, 16px side gutters) on full-bleed bands. 
 
 - **Phone (base):** one column everywhere. The top bar is 64px with the wordmark and a phone-icon-only red button. The perks band stacks its three items. The gallery is two columns (10px gap). Menu tabs scroll horizontally without a scrollbar. The fixed call bar (Appeler 1.4fr + La carte 1fr) slides up once the hero's buttons are scrolled past; the footer reserves 96px bottom padding for it.
 - **720px (tablet):** the phone button shows the number; the hero gets 88/96px padding; the perks band becomes three columns; the gallery three columns (14px gap); info blocks two columns with the call block spanning; the footer three columns (2fr 1.4fr 1fr).
-- **1040px (desktop):** the top bar grows to 76px and shows the nav; the hero fills the viewport minus the bar and perks band, content vertically centred; section heads put the H2 left and the intro right-aligned on the same baseline; menu rows flow in two columns (56px column gap); info blocks are three columns (1.1fr 1.1fr 0.9fr); Accès becomes text left, map right (1fr 1.25fr, 48px gap); the call bar is removed.
+- **1040px (desktop):** the top bar grows to 76px and shows the nav; the hero fills the viewport minus the bar and perks band, content vertically centred; section heads keep the intro under the H2 (max 60ch) with 32px below the head; menu rows flow in two columns (56px column gap); info blocks are three columns (1.1fr 1.1fr 0.9fr), top-aligned at their natural heights; Accès becomes text left, map right (1fr 1.25fr, 48px gap); the call bar is removed.
 
 Anchor scrolling is smooth with a 76px scroll padding for the sticky bar.
 
@@ -286,7 +286,7 @@ Flat by default. Surfaces are separated by tone (white, warm paper, anthracite, 
 
 ## Shapes
 
-Two corner values. Buttons, the formula card, info blocks, gallery photo slots and the map card use an 8px radius. Menu tabs and the open/closed status chip are full pills (999px). Bands (top bar, hero, perks, sections, footer) run full-bleed with square edges. The recurring mark is the 56 × 4px grill-red bar under every section title. Photo slots are 4:3 and clip their image.
+Two corner values. Buttons, the formula card, info blocks, gallery photo slots and the map card use an 8px radius. Menu tabs and the open/closed status chip are full pills (999px). The hero's temporary "Photo à venir" tag uses 6px; it goes away with the photo and is not a system value. Bands (top bar, hero, perks, sections, footer) run full-bleed with square edges. The recurring mark is the 56 × 4px grill-red bar under every section title. Photo slots are 4:3 and clip their image.
 
 ## Components
 
@@ -312,7 +312,7 @@ Big, bold, unmistakable: condensed uppercase labels on solid fills.
 Dish name (body strong) left, price (grill red, condensed, tabular) right on the same baseline, description in muted body small below, 16px vertical padding, hairline divider. An unknown price reads "en salle" in muted italic body, never a number.
 
 ### Formula card
-An anthracite 8px card above the menu tabs: mustard "Formule du midi" label and on-dark-muted line on the left, the 19 € price display on the right spanning both lines.
+An anthracite 8px card above the menu tabs: mustard "Formule du midi" label and on-dark-muted line on the left, the 19 € price display in mustard on the right spanning both lines.
 
 ### Perks band
 Full-bleed grill red under the hero: three items, each a 34px mustard line icon, a title-small bold line and an on-red-muted subline. Stacked on phone, three columns from 720px.
@@ -323,7 +323,7 @@ Full-bleed grill red under the hero: three items, each a 34px mustard line icon,
 - **Map consent card:** white with a hairline border and 8px radius, 360px minimum height. Shows a red pin, a title, the plain Google cookie notice, a red "Accepter et afficher le plan" button, a "retenir mon choix" checkbox (20px, red accent) and an itinerary link. The iframe replaces the card only after consent.
 
 ### Photo slots
-- **Hero slot:** full-bleed image under the scrim; until the photo exists, a large mustard line drawing (28% opacity) sits bottom-right with a "Photo à venir" tag.
+- **Hero slot:** full-bleed image under the scrim; until the photo exists, a large mustard line drawing (stroke at 50% opacity) sits bottom-right, bleeding off the right edge on phones (72% wide, max 520px) and set inside the frame from 1040px (40% wide, 4% from the right). The "Photo à venir" tag is a framed label: mustard text in a 1.5px dashed mustard border (70% opacity), 6px radius, on a translucent dark ground, pinned to the bottom-right corner.
 - **Gallery slot:** 4:3, 8px radius, raised anthracite ground with a centred mustard line drawing, an uppercase caption on a dark gradient at the bottom. The drawing and tag hide as soon as the image loads.
 
 ### Navigation
@@ -337,7 +337,7 @@ Anthracite, on-dark-muted body small text, white wordmark, white condensed colum
 
 ### Do:
 - **Do** put every primary action in a grill-red button with a condensed uppercase label and at least 48px height (44px minimum for any target).
-- **Do** show prices in grill red, Barlow Condensed 700, tabular figures, right-aligned against the dish name.
+- **Do** show menu prices in grill red, Barlow Condensed 700, tabular figures, right-aligned against the dish name; the formula price on anthracite is mustard.
 - **Do** close every section H2 with the 56 × 4px grill-red bar.
 - **Do** alternate white and warm-paper section grounds and keep anthracite for the hero, formula card, reserve block and footer.
 - **Do** switch the focus ring to mustard on anthracite and red grounds.
