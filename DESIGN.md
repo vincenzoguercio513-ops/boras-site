@@ -2,16 +2,19 @@
 name: Boras
 description: Direction « Braise » pour une brasserie-grill familiale de la galerie Hyper U de Brie-Comte-Robert. Fond noir chaud, titres serif condensés en capitales, accents orange braise.
 colors:
-  coal: "#0f0d0c"
-  coal-raised: "#171412"
-  coal-card: "#211c19"
+  bg-roast: "#1c1714"
+  surface: "#26201c"
+  surface-2: "#302824"
+  cream-section: "#f5ede1"
+  cream-card: "#fffaf3"
   ember: "#e8642c"
-  ember-soft: "#f08a55"
-  cream: "#efe6d8"
-  muted: "#b2a594"
-  hairline: "rgba(239, 230, 216, .14)"
-  hairline-strong: "rgba(239, 230, 216, .28)"
-  open-green: "#5fcf8a"
+  ember-text-on-cream: "#b4471a"
+  gold: "#f2b84b"
+  gold-text-on-cream: "#946515"
+  text-on-dark: "#f3ebdf"
+  muted-on-dark: "#bfb1a0"
+  text-on-cream: "#2a211b"
+  muted-on-cream: "#6e5f52"
 typography:
   display:
     fontFamily: "Instrument Serif, Times New Roman, serif"
@@ -36,7 +39,7 @@ typography:
     fontWeight: 700
     letterSpacing: "0.14em"
     textTransform: uppercase
-radius: 4px
+radius: "10px / 20px / 28px, boutons en pilule"
 ---
 
 # Boras : direction « Braise »
@@ -44,6 +47,8 @@ radius: 4px
 Inspirée d'une référence vidéo de site burger premium fournie par l'utilisateur (déc. 2026) : ambiance sombre et chaude, typographie de magazine, la nourriture mise en lumière comme sur un grill. Adaptée à Boras, pas copiée : nom, contenu et faits restent ceux du restaurant.
 
 ## Principes
+
+Version adoucie (15 déc. 2026, retour utilisateur : « trop noir, trop carré, trop rouge, police du bandeau ») : fond brun torréfié au lieu du noir, sections claires crème en panneaux arrondis (La carte, Infos pratiques, Accès), doré en deuxième couleur, boutons et onglets en pilule, cartes arrondies, plus d'espace. Le bandeau défilant est en Barlow gras plein avec des étoiles dorées.
 
 - **Le fond est du charbon, la braise est rare.** L'orange `ember` sert aux actions, aux prix, aux traits du dessin et aux sur-titres. Jamais en grand aplat hors boutons et formule.
 - **Titres serif condensés en capitales** (Instrument Serif), texte courant en Barlow. Les noms de plats de la carte sont en serif, les prix aussi.
