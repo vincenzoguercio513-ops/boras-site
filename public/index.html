@@ -6,7 +6,7 @@
   <title>Boras, restaurant à Brie-Comte-Robert | Grillades</title>
   <meta name="description" content="Bar brasserie dans la galerie Hyper U de Brie-Comte-Robert : grillades, burgers, salades et frites maison. Formule midi 19 €. Ouvert 7j/7 dès 8h30.">
   <link rel="canonical" href="https://boras-brasserie.onrender.com/">
-  <meta name="theme-color" content="#b3261e">
+  <meta name="theme-color" content="#0f0d0c">
   <meta property="og:type" content="restaurant">
   <meta property="og:site_name" content="Boras">
   <meta property="og:locale" content="fr_FR">
@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="Boras, bar brasserie à Brie-Comte-Robert : grillades, burgers, salades. Formule midi 19 €.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-serif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -289,7 +289,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-media" id="hero-media" aria-hidden="true">
         <img src="photos/hero.jpg" alt="" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()">
-        <svg class="hero-draw"><use href="#d-steak"/></svg>
+        <div class="hero-art">
+          <svg class="hero-draw"><use href="#d-burger"/></svg>
+          <span class="hero-note n1">Fait maison</span>
+          <span class="hero-note n2">Frites maison</span>
+          <span class="hero-note n3">Formule midi 19 €</span>
+        </div>
         <span class="slot-tag hero-tag">Photo à venir : hero.jpg</span>
       </div>
       <div class="container hero-content">
@@ -316,6 +321,7 @@
     <section class="section" id="carte" aria-labelledby="carte-title">
       <div class="container">
         <div class="section-head">
+          <p class="eyebrow">Du midi au soir</p>
           <h2 id="carte-title">La carte</h2>
           <p>Les prix connus sont affichés. Pour les autres plats, demandez en salle.</p>
         </div>
@@ -375,17 +381,18 @@
     <section class="section section-alt" id="plats" aria-labelledby="plats-title">
       <div class="container">
         <div class="section-head">
+          <p class="eyebrow">Cuisiné sur place</p>
           <h2 id="plats-title">Nos plats</h2>
           <p>Cuisinés sur place, servis généreusement.</p>
         </div>
         <!-- PHOTOS : déposer les fichiers dans public/photos/ (voir LISEZ-MOI.txt) -->
         <div class="gallery" id="plates">
-          <figure class="plate-slot"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-steak"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-piece-de-boeuf.jpg" alt="Pièce de bœuf, frites maison, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><figcaption>Pièce de bœuf, frites maison</figcaption></figure>
-          <figure class="plate-slot"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-chicken"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-poulet-poivrons.jpg" alt="Poulet sauté aux poivrons, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><figcaption>Poulet sauté aux poivrons</figcaption></figure>
-          <figure class="plate-slot"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-burger"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-burger.jpg" alt="Burger maison, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><figcaption>Burger maison</figcaption></figure>
-          <figure class="plate-slot"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-salad"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-salade-boras.jpg" alt="Salade Boras, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><figcaption>Salade Boras</figcaption></figure>
-          <figure class="plate-slot"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-creme"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/dessert-creme-brulee.jpg" alt="Crème brûlée, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><figcaption>Crème brûlée</figcaption></figure>
-          <figure class="plate-slot"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-choco"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/gouter-chocolat-chaud.jpg" alt="Chocolat chaud, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"><figcaption>Chocolat chaud</figcaption></figure>
+          <figure class="plate-slot"><span class="plate-media"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-steak"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-piece-de-boeuf.jpg" alt="Pièce de bœuf, frites maison, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></span><figcaption>Pièce de bœuf, frites maison</figcaption></figure>
+          <figure class="plate-slot"><span class="plate-media"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-chicken"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-poulet-poivrons.jpg" alt="Poulet sauté aux poivrons, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></span><figcaption>Poulet sauté aux poivrons</figcaption></figure>
+          <figure class="plate-slot"><span class="plate-media"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-burger"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-burger.jpg" alt="Burger maison, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></span><figcaption>Burger maison</figcaption></figure>
+          <figure class="plate-slot"><span class="plate-media"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-salad"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/plat-salade-boras.jpg" alt="Salade Boras, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></span><figcaption>Salade Boras</figcaption></figure>
+          <figure class="plate-slot"><span class="plate-media"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-creme"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/dessert-creme-brulee.jpg" alt="Crème brûlée, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></span><figcaption>Crème brûlée</figcaption></figure>
+          <figure class="plate-slot"><span class="plate-media"><span class="plate-draw" aria-hidden="true"><svg><use href="#d-choco"/></svg><span class="slot-tag">Photo à venir</span></span><img src="photos/gouter-chocolat-chaud.jpg" alt="Chocolat chaud, plat de Boras à Brie-Comte-Robert" loading="lazy" decoding="async" width="800" height="600" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></span><figcaption>Chocolat chaud</figcaption></figure>
         </div>
       </div>
     </section>
@@ -394,6 +401,7 @@
     <section class="section" id="infos" aria-labelledby="infos-title">
       <div class="container">
         <div class="section-head">
+          <p class="eyebrow">Venir chez Boras</p>
           <h2 id="infos-title">Infos pratiques</h2>
         </div>
         <div class="infos-grid">
@@ -436,7 +444,8 @@
       <div class="container resto-grid">
         <div class="resto-text">
           <div class="section-head">
-            <h2 id="resto-title">Le restaurant</h2>
+            <p class="eyebrow">Depuis juin 2024</p>
+          <h2 id="resto-title">Le restaurant</h2>
           </div>
           <p>Boras a ouvert en juin 2024 dans la galerie marchande de l'Hyper U de Brie-Comte-Robert, rue Gustave Eiffel. C'est un bar brasserie familial : des grillades, des burgers, des salades et des sandwichs, servis avec des frites faites maison.</p>
           <p>On y vient pour le café dès 8h30, pour la formule du midi à 19 € (entrée, plat et dessert), pour le goûter avec un chocolat chaud et des desserts, ou pour un dîner simple jusqu'à 20h30 en semaine.</p>
@@ -458,6 +467,7 @@
     <section class="section" id="acces" aria-labelledby="acces-title">
       <div class="container acces-grid">
         <div class="acces-text">
+          <p class="eyebrow">Galerie Hyper U</p>
           <h2 id="acces-title">Accès</h2>
           <p class="acces-address"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Galerie du centre commercial Hyper U<br>12 rue Gustave Eiffel, 77170 Brie-Comte-Robert</span></p>
           <p>Le parking de l'Hyper U est gratuit. Boras est dans la galerie, avec une petite terrasse côté parking.</p>
@@ -480,12 +490,17 @@
         </div>
       </div>
     </section>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Grillades — Burgers — Salades — Boras — </span><span>Grillades — Burgers — Salades — Boras — </span>
+      </div>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="container footer-grid">
       <div>
-        <p class="logo-word footer-logo">Boras</p>
+        <p class="footer-logo">Boras</p>
         <p>Bar brasserie, grillades et sandwichs.<br>Galerie Hyper U, 12 rue Gustave Eiffel,<br>77170 Brie-Comte-Robert</p>
       </div>
       <div>

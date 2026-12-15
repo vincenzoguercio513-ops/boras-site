@@ -8,7 +8,7 @@ Site de brasserie-grill classique : bandeau photo avec statut ouvert/fermé (heu
 - `public/index.html` : la page
 - `public/styles.css` : le style (mobile d'abord)
 - `public/main.js` : onglets de la carte, statut ouvert/fermé, plan Google Maps après accord
-- `public/fonts/` : polices auto-hébergées (Barlow Condensed et Barlow, licence OFL)
+- `public/fonts/` : polices auto-hébergées (Instrument Serif pour les titres, Barlow pour le texte, licence OFL)
 - `public/photos/` : photos du restaurant à déposer (voir `LISEZ-MOI.txt`)
 - `render.yaml` : déploiement Render (site statique gratuit)
 - `PRODUCT.md`, `DESIGN.md` : faits produit et règles de design

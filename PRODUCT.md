@@ -40,7 +40,7 @@ A small family-run brasserie inside a shopping-centre gallery, open from morning
 
 - Name "Boras". Voice: plain, friendly, family-run; no slogans.
 - Their real menu card is black with gold ornamental frames (evidence, not a binding style).
-- Standing preference (user, Dec 2026): the category-standard restaurant site, executed at the craft level of a polished grill/brasserie chain site ("style chaîne soignée": full-bleed photo hero, big buttons, clear menu, commercial). Earlier rejected looks: dark black-and-gold page, white tile with pink blocks, painted green shopfront.
+- Standing preference (user, 15 Dec 2026): direction « Braise », inspired by a premium burger-site video the user sent: dark warm background, condensed serif uppercase titles, ember-orange accents, glowing line drawing in the hero, outlined scrolling marquee. Earlier looks, all replaced: dark black-and-gold, white tile with pink blocks, painted green shopfront, red/anthracite "chaîne soignée".
 
 ## Evidence on Hand
 
