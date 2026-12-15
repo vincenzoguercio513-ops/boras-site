@@ -1,0 +1,5 @@
+# Boras, bar brasserie à Brie-Comte-Robert
+User-agent: *
+Allow: /
+
+Sitemap: https://boras-brasserie.onrender.com/sitemap.xml

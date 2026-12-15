@@ -7,7 +7,7 @@ Le site est pensé comme la devanture du restaurant : store rayé, vitrine à le
 ## Fichiers
 - `public/index.html` : la page
 - `public/styles.css` : le style (mobile d'abord)
-- `public/main.js` : **la carte** (`MENU`), **les photos** (`PHOTOS`), la pancarte et les horaires
+- `public/main.js` : onglets de la carte, statut ouvert/fermé, plan Google Maps après accord
 - `public/fonts/` : polices auto-hébergées (Rozha One, Yesteryear, Libre Franklin, licence OFL)
 - `public/photos/` : photos du restaurant à déposer (voir `LISEZ-MOI.txt`)
 - `render.yaml` : déploiement Render (site statique gratuit)
@@ -17,8 +17,11 @@ Le site est pensé comme la devanture du restaurant : store rayé, vitrine à le
 Déposez les fichiers dans `public/photos/` avec les noms listés dans `public/photos/LISEZ-MOI.txt`, puis `git add`, `git commit`, `git push` : Render redéploie tout seul. Tant qu'une photo manque, un dessin doré la remplace.
 
 ## Modifier la carte
-Tableau `MENU` dans `public/main.js`. `price: null` affiche « en salle ».
+La carte est écrite directement dans `public/index.html` (bloc commenté « LA CARTE »), pour que Google et les moteurs IA la lisent sans JavaScript. Pensez à reporter les nouveaux prix dans le bloc JSON-LD (`hasMenu`) en haut de la page et dans `public/llms.txt`.
 Prix vérifiés : salades (photo de la carte, sept. 2024) et formule du midi 19 € (avis client, juin 2025). Les autres prix sont à demander au restaurant.
+
+## SEO
+`robots.txt`, `sitemap.xml`, `llms.txt` et `og-image.png` (image de partage générée en Python avec Pillow) sont dans `public/`. Après un changement de domaine, remplacer `boras-brasserie.onrender.com` partout (canonical, og, JSON-LD, sitemap, robots, llms).
 
 ## En local
 `python -m http.server 5178 --directory public` puis http://localhost:5178
