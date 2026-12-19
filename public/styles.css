@@ -72,10 +72,7 @@ svg { display: block; }
 .hero-media { position: absolute; inset: 0; z-index: -1; background: radial-gradient(70% 70% at 50% 40%, #2c2827 0%, var(--night) 75%); }
 .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05); }
 .hero-media::after { content: ""; position: absolute; inset: 0; background: rgba(20, 17, 16, .5); }
-.hero-media.has-photo .hero-art, .hero-media.has-photo .hero-tag { display: none; }
-.hero-art { position: absolute; left: 50%; top: 52%; width: min(90vw, 620px); aspect-ratio: 1; transform: translate(-50%, -50%); }
-.hero-draw { width: 100%; height: 100%; fill: none; stroke: rgba(255, 255, 255, .13); stroke-width: .7; stroke-linecap: round; stroke-linejoin: round; }
-.hero-note { display: none; }
+.hero-media.has-photo .hero-tag { display: none; }
 .slot-tag { font: 600 .6875rem/1 var(--f); text-transform: uppercase; letter-spacing: .12em; }
 .hero-tag { position: absolute; right: 16px; bottom: 16px; z-index: 1; color: rgba(255,255,255,.75); padding: 9px 14px; border: 1.5px dashed rgba(255,255,255,.45); border-radius: 999px; }
 .hero-content { display: flex; flex-direction: column; align-items: center; padding: 72px 0 96px; }

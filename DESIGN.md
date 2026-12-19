@@ -43,7 +43,7 @@ Inspiré du site du Bouillon Chartier, que l'utilisateur a donné en référence
 - **Formes** : boutons, onglets et menu en pilule ; photos des plats en arche, en ovale et en arche inversée (alternés) ; plan en arche ; pied de page rouge avec de très grands bords arrondis en haut.
 - **Écho flou** : sous chaque titre de section, le sur-titre (`.eyebrow`) est un grand mot rouge flou et semi-transparent qui chevauche le titre. Il est décoratif (`aria-hidden`).
 - **Détails** : séparateur en tirets rouges décalés (`.dashes`), texte en courbe en SVG (`.curve`), apparition en fondu flou au défilement (classe `.reveal`, ajoutée par main.js, désactivée si l'utilisateur réduit les animations ; sans JS tout est visible).
-- **Hero** : photo en noir et blanc (`hero.jpg`, filtre grayscale) avec un voile sombre et un texte centré. Sans photo, fond anthracite avec le dessin du burger en trait blanc très léger.
+- **Hero** : photo en noir et blanc (`hero.jpg`, filtre grayscale) avec un voile sombre et un texte centré. Sans photo, fond anthracite uni.
 
 ## Fonctions conservées
 
