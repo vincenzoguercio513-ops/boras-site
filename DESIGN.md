@@ -41,9 +41,9 @@ Inspiré du site du Bouillon Chartier, que l'utilisateur a donné en référence
 - **Blanc, noir, un seul rouge** (`#c8102e`). Le rouge porte les titres de section, les boutons, les prix, les icônes et le pied de page.
 - **Une seule police**, Outfit (ronde, géométrique). Les titres sont en capitales, en graisse 800.
 - **Formes** : boutons, onglets et menu en pilule ; photos des plats en arche, en ovale et en arche inversée (alternés) ; plan en arche ; pied de page rouge avec de très grands bords arrondis en haut.
-- **Écho flou** : sous chaque titre de section, le sur-titre (`.eyebrow`) est un grand mot rouge flou et semi-transparent qui chevauche le titre. Il est décoratif (`aria-hidden`).
+- **Sous-titre** : sous chaque titre de section, le sur-titre (`.eyebrow`) est un sous-titre net, en capitales noires.
 - **Détails** : séparateur en tirets rouges décalés (`.dashes`), texte en courbe en SVG (`.curve`), apparition en fondu flou au défilement (classe `.reveal`, ajoutée par main.js, désactivée si l'utilisateur réduit les animations ; sans JS tout est visible).
-- **Hero** : photo en noir et blanc (`hero.jpg`, filtre grayscale) avec un voile sombre et un texte centré. Sans photo, fond anthracite uni.
+- **Hero** : pleine largeur, presque toute la hauteur de l'écran, titre sur deux longues lignes ; photo en noir et blanc (`hero.jpg`, filtre grayscale) avec un voile sombre et un texte centré. Sans photo, fond anthracite uni.
 
 ## Fonctions conservées
 
