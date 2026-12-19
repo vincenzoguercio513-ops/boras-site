@@ -40,7 +40,7 @@ A small family-run brasserie inside a shopping-centre gallery, open from morning
 
 - Name "Boras". Voice: plain, friendly, family-run; no slogans.
 - Their real menu card is black with gold ornamental frames (evidence, not a binding style).
-- Standing preference (user, 15 Dec 2026): direction « Braise », inspired by a premium burger-site video the user sent: dark warm background, condensed serif uppercase titles, ember-orange accents, glowing line drawing in the hero, outlined scrolling marquee. Earlier looks, all replaced: dark black-and-gold, white tile with pink blocks, painted green shopfront, red/anthracite "chaîne soignée".
+- Standing preference (user, 19 Dec 2026): style inspired by the Bouillon Chartier website (style only, not their brand): white background, one strong red, rounded bold geometric sans in uppercase, pill buttons and nav, arch/oval image shapes, dashed red separator, curved text, big rounded red footer, soft blur reveal on scroll. Earlier looks, all replaced: black-and-gold, white tile with pink, green shopfront, red/anthracite chain, dark "Braise" (with and without cream panels).
 
 ## Evidence on Hand
 

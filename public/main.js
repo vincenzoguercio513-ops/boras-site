@@ -93,3 +93,12 @@ if (stored()) { revokeBtn.hidden = false; loadMap(); }
 const bar = document.querySelector(".call-bar");
 new IntersectionObserver(([e]) => bar.classList.toggle("visible", !e.isIntersecting && e.boundingClientRect.top < 0))
   .observe(document.querySelector(".hero-actions"));
+
+/* --- Apparition douce au défilement (le contenu reste visible sans JS ou si l'animation est réduite) --- */
+const revealEls = document.querySelectorAll(".section-head, .formule, #menu-panels, .plate-slot, .info-block, .resto-text, .faq, .acces-text, .map, .curve");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  revealEls.forEach((el) => { el.classList.add("reveal"); io.observe(el); });
+}
